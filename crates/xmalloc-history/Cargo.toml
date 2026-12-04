@@ -1,0 +1,20 @@
+[package]
+name = "xmalloc-history"
+version = "0.1.0"
+edition = "2021"
+description = "Cross-platform reimplementation of malloc_history (memgraph analysis)"
+license = "Apache-2.0"
+
+[[bin]]
+name = "xmalloc_history"
+path = "src/main.rs"
+
+[dependencies]
+# memgraph 容器是 Apple binary plist
+plist = "1"
+flate2 = "1"
+anyhow = "1"
+cpp_demangle = "0.5.1"
+regex = "1.13.1"
+swift-demangler = "0.2.0"
+xsym = { path = "../xsym" }

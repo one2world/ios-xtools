@@ -1,0 +1,17 @@
+# Rust & build outputs
+/target/
+/build/
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Editor & IDE
+*.swp
+.idea/
+.vscode/
+
+# Local memgraph scratch fixtures
+/work/
+*.local.memgraph

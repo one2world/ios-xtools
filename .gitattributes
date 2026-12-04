@@ -1,0 +1,12 @@
+# Keep scripts, baselines and build inputs LF on every host.  The Windows CI
+# gate runs verify.sh under Git Bash and compares byte-for-byte.
+*.sh            text eol=lf
+*.py            text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+*.md            text eol=lf
+*.txt           text eol=lf
+*.rs            text eol=lf
+*.toml          text eol=lf
+*.memgraph      binary
+*.gz            binary

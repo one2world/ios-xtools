@@ -1,0 +1,19 @@
+[package]
+name = "xheap"
+version = "0.1.0"
+edition = "2021"
+description = "Offline macOS heap census tool"
+license = "Apache-2.0"
+
+[[bin]]
+name = "xheap"
+path = "src/main.rs"
+
+[dependencies]
+plist = "1"
+flate2 = "1"
+anyhow = "1"
+cpp_demangle = "0.5.1"
+regex = "1.13.1"
+swift-demangler = "0.2.0"
+xsym = { path = "../xsym" }

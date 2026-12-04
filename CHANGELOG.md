@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to `ios-xtools` are documented in this file.
+
+## [0.1.0] - 2026-12-04
+
+### Added
+
+- **`xsym` & `xsymbols`**: Pure-Rust cross-platform symbol engine and CLI (`xsymbols index`, `inspect`, `check`) supporting UUID-sharded `XSYM 1` symbol stores (`<store>/symbols/<u[0..2]>/<u[2..]>.xsym.gz`), `.dSYM` bundles (DWARF v2–v5 + `.bcsymbolmap`), 32/64-bit & Universal Fat Mach-O binaries (`iOS DeviceSupport`), `dyld_shared_cache` (+ subcaches & `.symbols`), Breakpad `.sym`, TSV overrides, and HTTP/HTTPS (`rustls`) symbol servers with local disk caching (`--symbols`, `--dsym`, `XTOOLS_SYMBOLS`, `XTOOLS_CACHE_DIR`).
+- **`xmalloc_history`**: Pure-Rust cross-platform reimplementation of `malloc_history` supporting `-allEvents`, `-allBySize`, `-allByCount`, `-callTree` (including single/multiple addresses, class/size filters, `-invert`, `-virtual`, `-collapseRecursion`, `-chargeSystemLibraries`, `-consolidateAllBySymbol`, `-consolidateSystemFramesBySymbol`, `-ignoreThreads`, `-highWaterMark`, `-uniquingTableStats`, and external `--symbols` / symbol server resolution).
+- **`xheap`**: Pure-Rust cross-platform reimplementation of `heap` supporting class/zone censuses (`-s`, `-H`, `-z`, `-q`, `--showSizes`, `--guessNonObjects`), regex/size `--addresses` filtering, `--layouts=<pattern>` and `--layouts=all` (ObjC/Swift/C++ ivar and bitfield layouts), and `--diffFrom` snapshot comparison.
+- **`xleaks`**: Pure-Rust cross-platform reimplementation of `leaks` supporting leak trees and classic `--list`, `--groupByType`, `--nostacks`, `--fullStacks`, `-e/--exclude`, `--autoreleasePools` (iOS & macOS hot-to-cold pool chains), `--referenceTree`, `--dominatorTree` (unfiltered, pattern, and address filters), `--trace` / `--traceTree`, `--debug` inspection modes, `--outputFile`, `--diffFrom`, and external `--symbols` resolution for both code frames and `__DATA` globals.
+- **`xvmmap`**: Pure-Rust cross-platform reimplementation of `vmmap` supporting full virtual memory region maps and `-summary`, `-pages`, `-v`, `-w`, `-submap`, `-noCoalesce`, `-allSplitLibs`, `-interleaved`, `-attributes`, `-sortBySize`, `-stacks` / `-fullStacks` VM allocation backtraces (with `--symbols` support), and `<address>` queries.
+- **`xfootprint`**: Pure-Rust cross-platform reimplementation of `footprint` supporting single- and multi-memgraph physical footprint analysis, category/dirty/clean/reclaimable/swapped/wired breakdowns, `-f bytes` / `-f pages`, `--sort`, `-w`, `-v` region tables, `-j` JSON export with exact per-region offsets, `--vmObjectDirty` conflict detection, and macOS `--sysFootprint`.
+- **`xmsl-collector`**: Native Rust DVT/DTX `remoteleaks` collector (`--dvt --udid`) for capturing Xcode-compatible `.memgraph` snapshots directly from iOS devices over `usbmuxd` + lockdown, plus macOS local `MallocStackLogging` uniquing-table and memgraph capture.
+- **Verification & CI**: Portable golden/SHA-256 verification (`scripts/verify-portable.sh`), `xsymbols` & stripped-memgraph acceptance (`crates/xsymbols/verify.sh`), macOS differential suites (`scripts/verify-fast.sh`, `scripts/verify-all.sh`), zero-Apple-FFI audit (`crates/xmalloc-history/verify_no_macos.sh`), and GitHub Actions CI + multi-platform release packaging workflows.

@@ -1,0 +1,1261 @@
+Process 428: 5 zones
+
+All zones: 117795 nodes malloced - Sizes: 61456KB[1] 32784KB[1] 16400KB[2] 9520KB[2] 4352KB[1] 4112KB[1] 2464KB[2] 2320KB[2] 2192KB[6] 1040KB[124] 1024KB[1] 848KB[1] 688KB[1] 640KB[1] 528KB[5] 400KB[1] 352KB[3] 336KB[4] 320KB[1] 288KB[7] 272KB[4] 240KB[1] 208KB[12] 192KB[1] 176KB[1] 160KB[28] 144KB[44] 128KB[2] 112KB[6] 96KB[4] 80KB[15] 64KB[351] 48KB[63] 32KB[160] 16KB[14] 15KB[2] 14.5KB[7] 14KB[2] 13.5KB[7] 13KB[20] 12.5KB[3] 11.5KB[5] 11KB[5] 10.5KB[7] 10KB[8] 9.5KB[13] 9KB[16] 8.5KB[33] 8KB[19] 7.5KB[29] 7KB[10] 6.5KB[49] 6KB[37] 5.5KB[39] 5KB[51] 4.5KB[59] 4KB[110] 3.5KB[99] 3KB[107] 2.5KB[361] 2KB[759] 1.5KB[2860] 1KB[81] 1008[186] 992[249] 976[48] 960[249] 944[276] 928[43] 912[300] 896[401] 880[7] 864[408] 848[344] 832[61] 816[294] 800[371] 784[58] 768[367] 752[340] 736[69] 720[239] 704[251] 688[12] 672[251] 656[194] 640[106] 624[186] 608[261] 592[90] 576[228] 560[170] 544[274] 528[437] 512[265] 496[441] 480[138] 464[218] 448[205] 432[651] 416[320] 400[122] 384[516] 368[766] 352[271] 336[314] 320[254] 304[3396] 288[500] 272[753] 256[263] 240[160] 224[178] 208[506] 192[302] 176[178] 160[1025] 144[1555] 128[2538] 112[4383] 96[3718] 80[13457] 64[24092] 48[32239] 32[10180] 16[1450] 
+
+Found:  1225 ObjC classes  10 Swift classes  123 CFTypes
+Derived 445 type names for non-objects from allocation backtraces
+
+-----------------------------------------------------------------------
+All zones: 117795 nodes (400384640 bytes)
+
+   COUNT      BYTES       AVG   CLASS_NAME                                        TYPE    BINARY
+   =====      =====       ===   ==========                                        ====    ======
+   36611    1856112      50.7   CFString                                          ObjC    CoreFoundation
+   33329  378124576   11345.2   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++     UnityFramework
+   12838    5518464     429.9   memalign in IphoneNewLabelAllocator::Allocate(unsigned long, int)  C++     UnityFramework
+    5548    5772896    1040.5   malloc in google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+    4056     515392     127.1   memalign in MemoryManager::LowLevelCAllocate(unsigned long, unsigned long)  C++     UnityFramework
+    2470      79040      32.0   Class.data (class_rw_t)                           C       libobjc.A.dylib
+    1421    1254656     882.9   malloc in google::sparsegroup<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+    1212      96960      80.0   OS_dispatch_semaphore                             ObjC    libdispatch.dylib
+    1068    1306832    1223.6   memalign in MemoryManager::LowLevelReallocate(void*, unsigned long, unsigned long)  C++     UnityFramework
+     707      33936      48.0   NSMutableArray                                    ObjC    CoreFoundation
+     683     351584     514.8   malloc in google::sparsegroup<KeyWrapper<Il2CppGenericClass*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericClass*>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+     683     224112     328.1   malloc in google::sparsegroup<KeyWrapper<Il2CppGenericInst const*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericInst const*>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+     677     548256     809.8   malloc in google::sparsegroup<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+     588     349472     594.3   NSMutableArray (Storage)                          C       CoreFoundation
+     585      38528      65.9   NSDictionary                                      ObjC    CoreFoundation
+     535      30720      57.4   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+     450      29968      66.6   malloc in _addToStatCache                         C       Foundation
+     449     134624     299.8   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+     425      49984     117.6   calloc in _xpc_dictionary_insert                  C       libxpc.dylib
+     423      13536      32.0   NSConcreteNotification                            ObjC    Foundation
+     413      13216      32.0   NSMutableDictionary                               ObjC    CoreFoundation
+     399      55200     138.3   NSPathStore2                                      ObjC    Foundation
+     389      31120      80.0   NSBundle                                          ObjC    Foundation
+     306      27040      88.4   non-object from libsystem_notify.dylib            C       libsystem_notify.dylib
+     288      13824      48.0   Class.data.extended (class_rw_ext_t)              C       libobjc.A.dylib
+     285      36144     126.8   calloc in _CFRuntimeCreateInstance                C       CoreFoundation
+     254      90032     354.5   NSMutableDictionary (Storage)                     C       CoreFoundation
+     239      12384      51.8   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+     210      15600      74.3   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+     189      11312      59.9   malloc in MTLPipelineDataCache::parseDataFileHeader()  C++     Metal
+     184      23552     128.0   malloc in _vasprintf                              C       libsystem_c.dylib
+     172      90816     528.0   AGXA11FamilyTexture                               ObjC    AGXMetalA11
+     172      74304     432.0   AGX::G10::Texture                                 C++     AGXMetalA11
+     171     201280    1177.1   malloc in google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+     167      27488     164.6   calloc in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+     157      12560      80.0   _TIPreference                                     ObjC    TextInput
+     142       6816      48.0   std::__shared_ptr_pointer<AssemblyInfo::AssemblyDetails*, AssemblyInfo::Create(MemLabelId const&)::$_0>  C++     UnityFramework
+     134       5632      42.0   NSArray                                           ObjC    CoreFoundation
+     130       2080      16.0   NSArray                                           ObjC    CoreFoundation
+     129      16512     128.0   OS_dispatch_queue_serial                          ObjC    libdispatch.dylib
+     116       9280      80.0   Class.data.readonly (class_ro_t)                  C       libobjc.A.dylib
+     110       5568      50.6   Class (objc_class)                                C       libobjc.A.dylib
+     102      16320     160.0   HIDServiceClient                                  ObjC    IOKit
+     102       1680      16.5   calloc in _IOHIDServiceClientCacheProperties      C       IOKit
+      96       1536      16.0   malloc in CGGlyphBuilderLockBitmaps               C       CoreGraphics
+      95      38352     403.7   calloc in CGGlyphBitmapCreate                     C       CoreGraphics
+      94      13536     144.0   CGPath                                            CFType  CoreGraphics
+      93       5952      64.0   calloc in _dispatch_continuation_alloc_from_heap$VARIANT$armv81  C       libdispatch.dylib
+      92       5888      64.0   OS_os_log                                         ObjC    libsystem_trace.dylib
+      92       4400      47.8   Class.data.properties (property_array_t)          C       libobjc.A.dylib
+      91      31472     345.8   CFDictionary (Value Storage)                      C       CoreFoundation
+      91       2912      32.0   malloc in CA::AttrList::set(unsigned int, _CAValueType, void const*)  C++     QuartzCore
+      90       2880      32.0   NSMutableSet                                      ObjC    CoreFoundation
+      87       3536      40.6   malloc in FindMasterFeatureMapEntry(unsigned int)  C       CoreText
+      86       3504      40.7   malloc in FirstBlockForScript(unsigned int, bool*)  C       CoreText
+      86       3504      40.7   malloc in LangSysTagsWithFallback(unsigned int)   C       CoreText
+      81       6480      80.0   BSObjCArgument                                    ObjC    BaseBoard
+      81       3888      48.0   malloc in -[NSXPCInterface _locked_methodInfoForSelector:createIfNecessary:]  C       Foundation
+      80      12800     160.0   APComponent                                       C++     AudioToolboxCore
+      80       2560      32.0   std::__shared_ptr_pointer<APComponent*, std::shared_ptr<APComponent>::__shared_ptr_default_delete<APComponent, APComponent>>  C++     AudioToolboxCore
+      74      23680     320.0   IOGPUMetalPooledResource                          ObjC    IOGPU
+      74       2704      36.5   malloc in MTLLibraryDataWithArchive::parseArchiveSync(NSError**, bool)  C++     Metal
+      72      19008     264.0   malloc in TCFFCIDParsingContext::TCFFCIDParsingContext(TDataReference const&, TOpenTypeCIDFont&, TCFFFontDictInfo*)  C++     libFontParser.dylib
+      72      11408     158.4   malloc in CG::Path::add_line_to_point(CGPoint const&, CGAffineTransform const*)  C++     CoreGraphics
+      72       4608      64.0   CFDictionary                                      ObjC    CoreFoundation
+      72       1152      16.0   malloc in OTFSetupHFMXAndVFMX(TSFNTData const&, int, std::unique_ptr<FPBigEndianScalar<short> const []>&, std::unique_ptr<FPBigEndianScalar<short> const []>&)  C++     libFontParser.dylib
+      72       1152      16.0   malloc in TCFFCIDParsingContext::SwipeResultsToFont(TOpenTypeCIDFont&)  C++     libFontParser.dylib
+      71      28880     406.8   CFDictionary (Key Storage)                        C       CoreFoundation
+      71       6032      85.0   CFData                                            ObjC    CoreFoundation
+      71       2272      32.0   malloc in hash_table_modify(x_hash_table_struct*, void*, void*, int)  C       QuartzCore
+      69      39456     571.8   malloc in CG::Path::add_quad_curve_to_point(CGPoint const&, CGPoint const&, CGAffineTransform const*)  C++     CoreGraphics
+      67      10976     163.8   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<char const*, char const*>> const, ___Il2CppMetadataTypeHandle const*>>> const&)  C++     UnityFramework
+      66       6336      96.0   UICTFontDescriptor                                ObjC    UIFoundation
+      66       6144      93.1   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+      59       3312      56.1   malloc in invocation function for block in MTLCompilerFSCache::openSync()  C++     Metal
+      57      87552    1536.0   malloc in atexit_register                         C       libsystem_c.dylib
+      57       2960      51.9   malloc in fscache_open_worker                     C       libCoreFSCache.dylib
+      56       4448      79.4   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+      55       3888      70.7   malloc in objc_initializeClassPair_internal(objc_class*, char const*, objc_class*, objc_class*)  C       libobjc.A.dylib
+      55       2560      46.5   malloc in os_log_create                           C       libsystem_trace.dylib
+      53       1696      32.0   NSMethodSignature                                 ObjC    CoreFoundation
+      53       1696      32.0   NSMethodSignature._frameDescriptor (struct NSMethodFrameDescriptor)  C       CoreFoundation
+      53        848      16.0   NSSet                                             ObjC    CoreFoundation
+      52       4656      89.5   NSSet                                             ObjC    CoreFoundation
+      50       7072     141.4   NSMapTable (Value Storage)                        C       Foundation
+      49       3136      64.0   NSXPCInterface                                    ObjC    Foundation
+      48       2304      48.0   CFSet                                             ObjC    CoreFoundation
+      46       8192     178.1   malloc in objc_setAssociatedObject                C       libobjc.A.dylib
+      45      14544     323.2   malloc in TBaseFont::NthLookup<OTL::GSUB>(OTL::GSUB const&, unsigned int) const  C++     CoreText
+      44      14176     322.2   NSMapTable (Key Storage)                          C       Foundation
+      44       5632     128.0   OS_dispatch_source                                ObjC    libdispatch.dylib
+      44       5504     125.1   CFSet (Value Storage)                             C       CoreFoundation
+      44       3520      80.0   OS_dispatch_group                                 ObjC    libdispatch.dylib
+      43       8256     192.0   calloc in __CFBasicHashRehash                     C       CoreFoundation
+      42      47216    1124.2   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+      42       2688      64.0   OS_dispatch_data                                  ObjC    libdispatch.dylib
+      40       1632      40.8   malloc in IsOTFeatureTurnedOnByShapingEngine(unsigned int)  C       CoreText
+      39       2960      75.9   non-object from MetalPerformanceShadersGraph      C       MetalPerformanceShadersGraph
+      38       4864     128.0   NSMapTable                                        ObjC    Foundation
+      38       3952     104.0   NSURL                                             ObjC    CoreFoundation
+      38       1824      48.0   NSMutableCharacterSet                             ObjC    CoreFoundation
+      37      33920     916.8   malloc in objc::UnattachedCategories::addForClass(locstamped_category_t, objc_class*)  C++     libobjc.A.dylib
+      37       2368      64.0   UIGestureGraphNode                                ObjC    UIKitCore
+      36      27072     752.0   TOpenTypeCIDDataForkFont                          C++     libFontParser.dylib
+      36      16128     448.0   malloc in TParsingContext::TParsingContext(TDataReference const&, unsigned long)  C++     libFontParser.dylib
+      36       6912     192.0   realloc in TParsingContext::DoFontInfoString(char const*, int&)  C++     libFontParser.dylib
+      36       3312      92.0   non-object with no stack backtrace                C       <unknown>
+      36        576      16.0   calloc in TGrowableBuffer::TGrowableBuffer(unsigned long, bool)  C++     libFontParser.dylib
+      36        576      16.0   malloc in TCFFCIDParsingContext::CFFLoadCIDFDSelect(TCFFFontInfo const*, TCFFFontDictInfo::DictSrc const*)  C++     libFontParser.dylib
+      35       3200      91.4   realloc in objc::UnattachedCategories::addForClass(locstamped_category_t, objc_class*)  C++     libobjc.A.dylib
+      34       2048      60.2   malloc in wireless_diagnostics::google::protobuf::SimpleDescriptorDatabase::DescriptorIndex<std::pair<void const*, int>>::AddSymbol(std::basic_string<char> const&, std::pair<void const*, int>)  C++     libprotobuf.dylib
+      34       1760      51.8   Class.data.protocols (protocol_array_t)           C       libobjc.A.dylib
+      33     139520    4227.9   malloc in invocation function for block in MTLCompilerFSCache::getElement(MTLUINT256_t, void**, unsigned long*)  C++     Metal
+      32       3584     112.0   IOGPUMetalResourcePool._resourceArgs (struct IOGPUNewResourceArgs)  C       IOGPU
+      32       3072      96.0   IOGPUMetalResourcePool                            ObjC    IOGPU
+      32       2560      80.0   NSLayoutConstraint                                ObjC    CoreAutoLayout
+      32       1536      48.0   NSISVariableObservation                           ObjC    CoreAutoLayout
+      31       3152     101.7   CFString (Storage)                                C       CoreFoundation
+      31       2608      84.1   NSMutableSet (Storage)                            C       CoreFoundation
+      31        624      20.1   malloc in std::vector<unsigned int>::__append(unsigned long)  C++     AGXMetalA11
+      30      22944     764.8   malloc in google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+      30       1920      64.0   CFDictionary                                      ObjC    CoreFoundation
+      29       8352     288.0   memalign in AGX::ESLStateLoadEncoderGen1<AGX::G10::Classes, AGX::G10::Encoders>::ESLStateLoadEncoderGen1(AGX::ProgramVariantType)  C++     AGXMetalA11
+      28       8064     288.0   malloc in -[CALayer init]                         C       QuartzCore
+      26      17984     691.7   malloc in __CFCreateCompactBitmap                 C       CoreFoundation
+      26      15760     606.2   calloc in OTL::CoverageBitmap::Reset(unsigned short, unsigned short)  C++     CoreText
+      26       8736     336.0   AGXA11FamilyBuffer                                ObjC    AGXMetalA11
+      26       1664      64.0   NSISRestrictedToZeroMarkerVariable                ObjC    CoreAutoLayout
+      26        832      32.0   UIGestureRecognizerTarget                         ObjC    UIKitCore
+      25       4416     176.6   calloc in grow_refs_and_insert(weak_entry_t*, objc_object**)  C       libobjc.A.dylib
+      25       1808      72.3   malloc in std::basic_string<char>::__assign_no_alias<true>(char const*, unsigned long)  C++     libc++.1.dylib
+      24       2880     120.0   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ArgumentTable, 6ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+      24        768      32.0   BSMutableSettings                                 ObjC    BaseBoard
+      24        400      16.7   malloc in _CFXNotificationRegistrarAddObject      C       CoreFoundation
+      23       2944     128.0   CFPrefsPlistSource                                ObjC    CoreFoundation
+      23        736      32.0   CALayer                                           ObjC    QuartzCore
+      23        368      16.0   NSMutableDictionary.cow (struct __cow_state_t)    C       CoreFoundation
+      22       5632     256.0   malloc in CG::Path::close_subpath()               C++     CoreGraphics
+      22       1056      48.0   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+      22        928      42.2   malloc in BootConfig::Data::Append(char const*, unsigned long, char const*, unsigned long)  C++     UnityFramework
+      21       2688     128.0   CFPrefsManagedSource                              ObjC    CoreFoundation
+      20       8960     448.0   _MTLFunctionInternal                              ObjC    Metal
+      20       2592     129.6   CFDictionary (Weak Key Storage)                   C       CoreFoundation
+      20       2560     128.0   CFPrefsSuiteSearchListSource                      ObjC    CoreFoundation
+      20       2560     128.0   NSMapTable                                        ObjC    Foundation
+      20       1280      64.0   CFBag                                             CFType  CoreFoundation
+      20       1280      64.0   NSISUnrestrictedVariable                          ObjC    CoreAutoLayout
+      20       1280      64.0   NSLayoutXAxisAnchor                               ObjC    CoreAutoLayout
+      20        640      32.0   CUINamedRenditionInfo                             ObjC    CoreUI
+      20        640      32.0   CUINamedRenditionInfo._bitmap (malloc)            C       CoreUI
+      20        640      32.0   NSTaggedPointerStringCStringContainer             ObjC    CoreFoundation
+      20        640      32.0   __NSObserver                                      ObjC    Foundation
+      19       2176     114.5   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ArgumentTable, 7ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+      19       2000     105.3   CFArray                                           ObjC    CoreFoundation
+      19       1632      85.9   malloc in AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::registerVariantEventInfo(unsigned long, AGX::FunctionCompiledEventInfo const&)  C++     AGXMetalA11
+      19       1216      64.0   pthread_mutex_t                                   C       libpthread.dylib
+      19        608      32.0   NSUUID                                            ObjC    Foundation
+      18      16736     929.8   malloc in TBMPDataCache::PageForCharacter(unsigned int) const  C++     CoreText
+      18      10368     576.0   LibraryWithData                                   C++     Metal
+      18       2592     144.0   OS_dispatch_mach                                  ObjC    libdispatch.dylib
+      18       1440      80.0   malloc in invocation function for block in MTLLibraryCache::newLibraryData(MTLUINT256_t const&, NSError**, MTLLibraryData* (NSError**) block_pointer)  C++     Metal
+      18       1152      64.0   BSObjCMethod                                      ObjC    BaseBoard
+      17       2416     142.1   non-object from CoreMotion                        C       CoreMotion
+      16       9472     592.0   GpuProgramMetal                                   C++     UnityFramework
+      16       8928     558.0   NSHashTable (Weak Object Storage)                 C       Foundation
+      16       1280      80.0   NSHashTable                                       ObjC    Foundation
+      16       1200      75.0   malloc in invocation function for block in AGX::G10::FragmentProgramVariant* AGX::UserCommonShaderFactory<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::createFragmentProgramVariant<MTLRenderPipelineDescriptor>(MTLRenderPipelineDescriptor*, AGXA11FamilyDevice*, unsigned long, AGXA11FamilyBinaryArchive*, NSArray*, AGX::G10::FragmentProgram*, AGX::VertexProgramVaryings const*, NSObject<OS_dispatch_data>*, bool, void (AGX::G10::FragmentProgramVariant*, NSMutableDictionary*, MTLCompilerError, NSString*, NSObject<OS_dispatch_data>*) block_pointer)  C++     AGXMetalA11
+      16       1024      64.0   NSLayoutYAxisAnchor                               ObjC    CoreAutoLayout
+      16       1024      64.0   _MTLLibrary                                       ObjC    Metal
+      16        576      36.0   __NSExactBlockVariable__                          ObjC    CoreFoundation
+      16        512      32.0   BSMutableIntegerMap                               ObjC    BaseBoard
+      16        256      16.0   NSMutableSet.cow (struct __cow_state_t)           C       CoreFoundation
+      15       2880     192.0   CFRunLoopSource                                   CFType  CoreFoundation
+      15        720      48.0   MTLVertexAttributeInternal                        ObjC    Metal
+      15        480      32.0   NSArray                                           ObjC    CoreFoundation
+      15        480      32.0   NSArray._list (id[])                              C       CoreFoundation
+      14      16672    1190.9   malloc in -[NSISEngine init]                      C       CoreAutoLayout
+      14       2240     160.0   IOGPUMetalDeviceShmem                             ObjC    IOGPU
+      14       1792     128.0   NSMapTable (Weak Key Storage)                     C       Foundation
+      14        672      48.0   CALayerArray                                      ObjC    QuartzCore
+      14        448      32.0   _NSXPCConnectionClassCache                        ObjC    Foundation
+      14        448      32.0   malloc in IOGPUDeviceCreateDeviceShmem            C       IOGPU
+      14        336      24.0   calloc in _fetchInitializingClassList(bool)       C       libobjc.A.dylib
+      14        224      16.0   calloc in classDescription_locked(objc_class*)    C       QuartzCore
+      13       2704     208.0   CFAllocator                                       CFType  CoreFoundation
+      13       2704     208.0   UITapRecognizer                                   ObjC    UIKitCore
+      13       1664     128.0   calloc in _dispatch_source_timer_create           C       libdispatch.dylib
+      13        624      48.0   malloc in __associateFlagWithPreferencesKeyLocked  C       UIKitCore
+      12     589824   49152.0   MTLResourceList                                   ObjC    Metal
+      12     164368   13697.3   caulk::alloc::darwin_resource in (anonymous namespace)::EABLImpl::create(unsigned int, unsigned int, bool)  C++     AudioToolboxCore
+      12      67584    5632.0   malloc in -[MTLResourceList initWithCapacity:]    C       Metal
+      12       3072     256.0   OS_xpc_connection                                 ObjC    libxpc.dylib
+      12       1152      96.0   OS_xpc_dictionary                                 ObjC    libxpc.dylib
+      12        768      64.0   NSISRestrictedToNonNegativeVariable               ObjC    CoreAutoLayout
+      12        640      53.3   malloc in __Balloc_D2A                            C       libsystem_c.dylib
+      12        384      32.0   NSDictionary                                      ObjC    CoreFoundation
+      12        384      32.0   __CFPrefsWeakObservers                            ObjC    CoreFoundation
+      12        192      16.0   NSDictionary.cow (struct __cow_state_t)           C       CoreFoundation
+      11       9840     894.5   malloc in _CFCharacterSetInitCopyingSet           C       CoreFoundation
+      11       8800     800.0   TTenuousComponentFont                             C++     CoreText
+      11       2288     208.0   TTrueTypeDataForkFont                             C++     libFontParser.dylib
+      11       1712     155.6   NSDictionary (Storage)                            C       CoreFoundation
+      11       1056      96.0   BSObjCBlockArgument                               ObjC    BaseBoard
+      11       1056      96.0   _MTLLibrary._cacheEntry (struct MTLLibraryContainer)  C       Metal
+      11       1056      96.0   calloc in _dispatch_unote_register_muxed$VARIANT$armv81  C       libdispatch.dylib
+      11       1056      96.0   malloc in __CGTypeRegisterInternal                C       CoreGraphics
+      11        944      85.8   CGColor                                           CFType  CoreGraphics
+      11        880      80.0   malloc in invocation function for block in MTLLibraryBuilder::findOrCreateLibraryContainer(MTLUINT256_t const&, bool*)  C++     Metal
+      11        720      65.5   malloc in _dispatch_lane_create_with_target       C       libdispatch.dylib
+      11        352      32.0   UIApplicationSceneSettingsDiffInspector           ObjC    UIKitCore
+      10      20480    2048.0   AGXA11FamilyRenderPipeline                        ObjC    AGXMetalA11
+      10       2560     256.0   UITraitCollection                                 ObjC    UIKitCore
+      10       1280     128.0   CFPrefsSearchListSource                           ObjC    CoreFoundation
+      10       1280     128.0   NSMachPort                                        ObjC    CoreFoundation
+      10       1280     128.0   calloc in color_space_state_create_icc            C       CoreGraphics
+      10        960      96.0   malloc in _CFArrayReplaceValues                   C       CoreFoundation
+      10        832      83.2   malloc in ProgramVaryingTable<AGX::G10::Encoders, AGX::G10::Classes>::updateVaryingTable(std::vector<FragmentShaderIteration> const&, std::array<AGX::PPPEncoderGen2<AGX::G10::ESLEncoder, AGX::G10::VsStateConfig>::VaryingTableBits, 3ul>&, std::vector<ProgramVaryingTable<AGX::G10::Encoders, AGX::G10::Classes>::VITFragmentInfo>&, std::vector<unsigned int> const&, flatbuffers::Vector<flatbuffers::Offset<AGCCodeTranslator::VertexShaderOutIterator>> const*)  C++     AGXMetalA11
+      10        800      80.0   _NSXPCDistantObject                               ObjC    Foundation
+      10        640      64.0   NSLayoutDimension                                 ObjC    CoreAutoLayout
+      10        640      64.0   memalign in id2data(objc_object*, usage)          C       libobjc.A.dylib
+      10        560      56.0   NSConcreteValue                                   ObjC    Foundation
+      10        352      35.2   malloc in std::unordered_map<unsigned int, std::pair<unsigned short, unsigned short>>::unordered_map(std::unordered_map<unsigned int, std::pair<unsigned short, unsigned short>> const&)  C++     libFontParser.dylib
+      10        160      16.0   calloc in _cfmp_record_intent_to_invalidate       C       CoreFoundation
+       9      36864    4096.0   @autoreleasepool content                          C       libobjc.A.dylib
+       9      32256    3584.0   malloc in AGX::FragmentProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes>::FragmentProgramVariantESLState(AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, _AGCDrawBufferState const&, AGX::G10::IndirectArgumentLayout const* const*, bool, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*)  C++     AGXMetalA11
+       9      23040    2560.0   AGXA11FamilyFragmentProgram                       ObjC    AGXMetalA11
+       9      23040    2560.0   AGXA11FamilyRenderPipeline._impl (struct)         C       AGXMetalA11
+       9      23040    2560.0   malloc in invocation function for block in AGX::UserCommonShaderFactory<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::createVertexProgramVariant(MTLRenderPipelineDescriptor*, AGXA11FamilyDevice*, unsigned long, AGXA11FamilyBinaryArchive*, NSArray*, AGX::G10::VertexProgram*, AGX::G10::FragmentProgramVariant*, NSObject<OS_dispatch_data>*, NSObject<OS_dispatch_data>*, bool, void (AGX::G10::VertexProgramVariant*, NSMutableDictionary*, MTLCompilerError, NSString*) block_pointer)  C++     AGXMetalA11
+       9       1024     113.8   malloc in dispatch_data_create$VARIANT$armv81     C       libdispatch.dylib
+       9       1008     112.0   NSKeyValueSlowMutableCollectionGetter             ObjC    Foundation
+       9        752      83.6   malloc in addMethod(objc_class*, objc_selector*, void (*)(), char const*, bool)  C       libobjc.A.dylib
+       9        720      80.0   NSKeyValueSlowSetter                              ObjC    Foundation
+       9        432      48.0   UICachedDeviceWhiteColor                          ObjC    UIKitCore
+       9        432      48.0   malloc in invocation function for block in Overlay::onCommandBufferCommit(id<MTLCommandBuffer>)  C++     libMTLHud.dylib
+       9        288      32.0   AGXA11FamilyComputeOrFragmentOrTileProgram        ObjC    AGXMetalA11
+       8      40960    5120.0   calloc in weak_resize(weak_table_t*, unsigned long)  C       libobjc.A.dylib
+       8      12288    1536.0   calloc in __CFTSDGetTable                         C       CoreFoundation
+       8       8896    1112.0   NSMapTable (Weak Value Storage)                   C       Foundation
+       8       4800     600.0   malloc in -[AGXA11FamilyDevice setupCompiler:]    C       AGXMetalA11
+       8       2176     272.0   _UIRelationshipGestureRecognizer                  ObjC    UIKitCore
+       8       1792     224.0   CFBundle                                          CFType  CoreFoundation
+       8       1664     208.0   malloc in objc_object::sidetable_retain(bool)     C++     libobjc.A.dylib
+       8        768      96.0   CGColorSpace                                      CFType  CoreGraphics
+       8        640      80.0   NSISInlineStorageVariable                         ObjC    CoreAutoLayout
+       8        512      64.0   malloc in std::basic_string<char>::__assign_external(char const*, unsigned long)  C++     libc++.1.dylib
+       8        448      56.0   NSMethodSignature._typeString (char[])            C       CoreFoundation
+       8        448      56.0   malloc in typeStringRetain                        C       CoreFoundation
+       8        384      48.0   _TIPreferenceDomain                               ObjC    TextInput
+       8        128      16.0   calloc in CA::Layer::setter(unsigned int, _CAValueType, void const*)  C++     QuartzCore
+       7       6768     966.9   malloc in classDescription_locked(objc_class*)    C       QuartzCore
+       7       4256     608.0   TBaseFont                                         C++     CoreText
+       7       2800     400.0   UIBarButtonItem                                   ObjC    UIKitCore
+       7       1456     208.0   CFRunLoopMode                                     CFType  CoreFoundation
+       7        896     128.0   OS_dispatch_queue_runloop                         ObjC    libdispatch.dylib
+       7        560      80.0   _NSXPCConnectionExportedObjectTable               ObjC    Foundation
+       7        560      80.0   malloc in _fetchInitializingClassList(bool)       C       libobjc.A.dylib
+       7        384      54.9   malloc in std::unordered_map<std::basic_string<char>, std::basic_string<char>>::unordered_map(std::initializer_list<std::pair<std::basic_string<char> const, std::basic_string<char>>>)  C++     MilAneflow
+       7        336      48.0   MTLFunctionConstantInternal                       ObjC    Metal
+       7        336      48.0   _NSXPCConnectionImportInfo                        ObjC    Foundation
+       7        336      48.0   _NSXPCConnectionRequestedReplies                  ObjC    Foundation
+       7        224      32.0   NSDictionary                                      ObjC    CoreFoundation
+       7        224      32.0   NSNumber                                          ObjC    CoreFoundation
+       7        224      32.0   _NSXPCConnectionExpectedReplies                   ObjC    Foundation
+       7        176      25.1   malloc in __sel_registerName(char const*, bool, bool)  C       libobjc.A.dylib
+       7        160      22.9   calloc in LI_get_thread_info                      C       libsystem_info.dylib
+       7        160      22.9   malloc in CA::AttrList::Node::alloc_memory(_CAValueType)  C++     QuartzCore
+       7        112      16.0   NSMutableArray.cow (struct __cow_state_t)         C       CoreFoundation
+       6      12288    2048.0   AGXA11FamilyVertexProgram                         ObjC    AGXMetalA11
+       6       2688     448.0   TFPFont                                           C++     libFontParser.dylib
+       6       1632     272.0   NSCache._cache (struct cache_s)                   C       CoreFoundation
+       6        992     165.3   calloc in _value_entry_table_resize               C       libcache.dylib
+       6        960     160.0   CFRunLoopObserver                                 CFType  CoreFoundation
+       6        960     160.0   NSXPCConnection                                   ObjC    Foundation
+       6        832     138.7   calloc in _entry_table_resize                     C       libcache.dylib
+       6        768     128.0   CGFont                                            CFType  CoreGraphics
+       6        768     128.0   OS_dispatch_queue_concurrent                      ObjC    libdispatch.dylib
+       6        768     128.0   calloc in -[AGXA11FamilyCommandBuffer initWithQueue:retainedReferences:]  C       AGXMetalA11
+       6        768     128.0   calloc in x_hash_table_new_                       C       QuartzCore
+       6        576      96.0   IOHIDNotification                                 CFType  IOKit
+       6        576      96.0   malloc in cache_set_name                          C       libcache.dylib
+       6        576      96.0   malloc in x_hash_table_new_                       C       QuartzCore
+       6        480      80.0   NSKeyValueSlowGetter                              ObjC    Foundation
+       6        400      66.7   malloc in TFPFont::TFPFont(TFont const*, __CFString const*, timespec)  C++     libFontParser.dylib
+       6        384      64.0   calloc in os_state_add_handler                    C       libsystem_trace.dylib
+       6        384      64.0   malloc in -[AGXA11FamilyDevice initWithAcceleratorPort:simultaneousInstances:]  C       AGXMetalA11
+       6        288      48.0   BSObjCProtocol                                    ObjC    BaseBoard
+       6        288      48.0   malloc in CA::Render::add_observer(CA::Render::NotificationName, CA::Render::Object*, void (*)(CA::Render::Object*, void*, void*), void*, bool)  C++     QuartzCore
+       6        224      37.3   malloc in std::vector<char>::__append(unsigned long, char const&)  C++     AudioToolboxCore
+       6        192      32.0   BSIntegerMap                                      ObjC    BaseBoard
+       6        192      32.0   NSCache                                           ObjC    CoreFoundation
+       6        144      24.0   malloc in dyld4::RuntimeState::_instantiateTLVs(unsigned long)  C++     dyld
+       5      27008    5401.6   calloc in _RegisterFilePropertyProvider           C       CoreServicesInternal
+       5      20480    4096.0   malloc in __smakebuf                              C       libsystem_c.dylib
+       5      10272    2054.4   malloc in Resampler2::Resampler2(double, double, unsigned int, unsigned int, unsigned int, double, bool)  C++     AudioToolboxCore
+       5       9616    1923.2   malloc in invocation function for block in AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::compileDriverShaders(AGXA11FamilyDevice*)  C++     AGXMetalA11
+       5       3200     640.0   TSplicedFont                                      C++     CoreText
+       5       2800     560.0   UICTFont                                          ObjC    UIFoundation
+       5       2000     400.0   malloc in moreglue                                C       libsystem_c.dylib
+       5       1520     304.0   CGDataProvider                                    CFType  CoreGraphics
+       5       1040     208.0   OS_dispatch_workloop                              ObjC    libdispatch.dylib
+       5        800     160.0   _NSThreadData                                     ObjC    Foundation
+       5        640     128.0   NSMachPort                                        ObjC    CoreFoundation
+       5        496      99.2   malloc in CG::Path::move_to_point(CGPoint const&, CGAffineTransform const*)  C++     CoreGraphics
+       5        400      80.0   NSMutableRLEArray.theList (struct _NSRefCountedRunArray)  C       Foundation
+       5        400      80.0   NSPointerArray                                    ObjC    Foundation
+       5        320      64.0   IOGPUMetalDeviceShmemPool                         ObjC    IOGPU
+       5        320      64.0   NSThread                                          ObjC    Foundation
+       5        320      64.0   UICachedDeviceRGBColor                            ObjC    UIKitCore
+       5        320      64.0   __NSFontExtraData                                 ObjC    UIFoundation
+       5        240      48.0   CFBasicHash                                       CFType  CoreFoundation
+       5        240      48.0   NSKeyValueObservance                              ObjC    Foundation
+       5        240      48.0   NSKeyValueUnnestedProperty                        ObjC    Foundation
+       5        192      38.4   malloc in color_space_state_create_icc            C       CoreGraphics
+       5        160      32.0   BSSettings                                        ObjC    BaseBoard
+       5        160      32.0   NSPointerArray (Weak Object Storage)              C       Foundation
+       5        160      32.0   TParserDictionary                                 C++     libFontParser.dylib
+       5        160      32.0   _UITextAttributeDictionaryImplM                   ObjC    UIKitCore
+       5        144      28.8   malloc in _CFXNotificationRegistrarAddName        C       CoreFoundation
+       5         80      16.0   NSCountedSet                                      ObjC    Foundation
+       5         80      16.0   NSMutableRLEArray                                 ObjC    Foundation
+       4      66048   16512.0   calloc in -[AGXA11FamilyRenderContext initWithCommandBuffer:descriptor:subEncoderIndex:framebuffer:]  C       AGXMetalA11
+       4      16896    4224.0   calloc in IOGPUResourceListInit                   C       IOGPU
+       4       8848    2212.0   malloc in OTL::GPOS::ApplyPairPosAccelerated(OTL::Lookup const&, TGlyphIterator&) const  C++     CoreText
+       4       8240    2060.0   malloc in CFCharacterSetCreateWithBitmapRepresentation  C       CoreFoundation
+       4       5888    1472.0   calloc in IOGPUMetalCommandBufferStorageCreateExt  C       IOGPU
+       4       4192    1048.0   NSPointerArray (Object Storage)                   C       Foundation
+       4       2496     624.0   CA::Display::IOMFBDisplay                         C++     QuartzCore
+       4       1984     496.0   UIScrollViewKnobLongPressGestureRecognizer        ObjC    UIKitCore
+       4       1792     448.0   UITextInputTraits                                 ObjC    UIKitCore
+       4       1680     420.0   calloc in BOM_malloczero                          C       CoreUI
+       4       1568     392.0   calloc in AllocRawMemory(unsigned int, unsigned char)  C       libFontParser.dylib
+       4       1088     272.0   IOGPUMetalResource                                ObjC    IOGPU
+       4        768     192.0   malloc in query_displays()                        C       QuartzCore
+       4        704     176.0   BSXPCServiceConnectionEventHandler                ObjC    BoardServices
+       4        704     176.0   CFXNotificationRegistrar                          CFType  CoreFoundation
+       4        640     160.0   BSXPCServiceConnection                            ObjC    BoardServices
+       4        640     160.0   NSTextContainer                                   ObjC    UIFoundation
+       4        512     128.0   TFileDataReference                                C++     libFontParser.dylib
+       4        480     120.0   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::BackgroundObjectArgumentTable, 6ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+       4        480     120.0   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ComputeArgumentTable, 6ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+       4        480     120.0   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::EndOfTileArgumentTable, 6ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+       4        448     112.0   malloc in CA::Layer::class_state(objc_class*)     C++     QuartzCore
+       4        384      96.0   _UIOLAConfigurationHistory                        ObjC    UIKitCore
+       4        384      96.0   malloc in std::vector<TFont*>::vector(std::vector<TFont*> const&)  C++     libFontParser.dylib
+       4        352      88.0   calloc in AllocNodeMemory(unsigned int)           C       libFontParser.dylib
+       4        320      80.0   AGXA11FamilyDepthStencilState                     ObjC    AGXMetalA11
+       4        320      80.0   NSKeyValueMethodGetter                            ObjC    Foundation
+       4        320      80.0   NSPointerArray                                    ObjC    Foundation
+       4        320      80.0   malloc in -[AGXA11FamilyDevice newDepthStencilStateWithDescriptor:]  C       AGXMetalA11
+       4        256      64.0   CALayerArray._ivars (struct)                      C       QuartzCore
+       4        256      64.0   UIDynamicSystemColor                              ObjC    UIKitCore
+       4        256      64.0   _UIALAConfigurationHistory                        ObjC    UIKitCore
+       4        256      64.0   malloc in cvmsFreeBlockAdd                        C       libCoreFSCache.dylib
+       4        192      48.0   BSSimpleAssertion                                 ObjC    BaseBoard
+       4        192      48.0   NSCountableTextRange                              ObjC    UIFoundation
+       4        192      48.0   NSKeyValueContainerClass                          ObjC    Foundation
+       4        192      48.0   OS_xpc_string                                     ObjC    libxpc.dylib
+       4        176      44.0   malloc in BOM_malloc                              C       CoreUI
+       4        128      32.0   CFNotificationCenter                              CFType  CoreFoundation
+       4        128      32.0   NSKeyValueObservationInfo                         ObjC    Foundation
+       4        128      32.0   OS_xpc_endpoint                                   ObjC    libxpc.dylib
+       4        128      32.0   _UITextKitTextPosition                            ObjC    UIKitCore
+       4        128      32.0   calloc in create_private_data_with_path_and_name  C       CoreGraphics
+       4        128      32.0   malloc in -[LSRecord(Private) _propertyClassesForCoding]  C       CoreServices
+       4        128      32.0   malloc in TBaseFont::CreateTraitsValuesFromTraitsDictionary(__CFDictionary const*)  C++     CoreText
+       4        128      32.0   malloc in __CFBasicHashRehash                     C       Foundation
+       4        128      32.0   malloc in heap_alloc                              C       libCoreFSCache.dylib
+       4        112      28.0   malloc in xpc_string_create                       C       libxpc.dylib
+       4         64      16.0   BSAtomicSignal                                    ObjC    BaseBoard
+       4         64      16.0   CADisplay                                         ObjC    QuartzCore
+       4         64      16.0   NSCountableTextLocation                           ObjC    UIFoundation
+       4         64      16.0   _BSServiceDispatchingQueueImpl                    ObjC    BoardServices
+       4         64      16.0   _UITextAttributeDefaults                          ObjC    UIKitCore
+       4         64      16.0   malloc in CGColorSpaceSetProperty                 C       CoreGraphics
+       4         64      16.0   malloc in LI_get_thread_info                      C       libsystem_info.dylib
+       4         64      16.0   malloc in look_up_class                           C       libobjc.A.dylib
+       3      49152   16384.0   CFData (Bytes Storage)                            C       CoreFoundation
+       3      24576    8192.0   malloc in CA::Transaction::create()               C++     QuartzCore
+       3      14400    4800.0   malloc in _CFXNotificationRegistrarAddObserver    C       CoreFoundation
+       3       4816    1605.3   AGX::EndOfTileProgramKey                          C++     AGXMetalA11
+       3       1584     528.0   IOHIDEventSystemClient                            CFType  IOKit
+       3       1536     512.0   NSOperationQueue                                  ObjC    Foundation
+       3       1008     336.0   IOSurface._impl (malloc)                          C       IOSurface
+       3        960     320.0   malloc in invocation function for block in AGX::Heap<true>::allocateImpl(unsigned long, IOGPUResourceInfo&)  C++     AGXMetalA11
+       3        912     304.0   UITapGestureRecognizer                            ObjC    UIKitCore
+       3        672     224.0   APComponent_NSExtension                           C++     AudioToolboxCore
+       3        576     192.0   CA::Render::Surface                               C++     QuartzCore
+       3        576     192.0   CFRunLoop                                         CFType  CoreFoundation
+       3        576     192.0   NSTimer                                           ObjC    CoreFoundation
+       3        528     176.0   ColorSyncProfile                                  CFType  ColorSync
+       3        528     176.0   IOHIDEventQueue                                   CFType  IOKit
+       3        480     160.0   malloc in ripc_InitializeColorTransform           C       CoreGraphics
+       3        432     144.0   malloc in TFPFont::GetFontInfo() const            C++     libFontParser.dylib
+       3        384     128.0   AGXA11FamilySampler                               ObjC    AGXMetalA11
+       3        384     128.0   malloc in CFCharacterSetCreateWithCharactersInString  C       CoreFoundation
+       3        384     128.0   malloc in mach_msg_overwrite                      C       libsystem_kernel.dylib
+       3        368     122.7   __CFSafelyReallocateWithAllocator in CFCharacterSetCreateWithBitmapRepresentation  C       CoreFoundation
+       3        336     112.0   IOMIGMachPort                                     CFType  IOKit
+       3        336     112.0   NSLocale                                          ObjC    CoreFoundation
+       3        336     112.0   calloc in get_font_info                           C       CoreGraphics
+       3        336     112.0   calloc in get_unused_drawable(_CAMetalLayerPrivate*, CAMetalLayerRotation, bool, bool)  C       QuartzCore
+       3        336     112.0   malloc in -[AGXA11FamilyDevice newSamplerStateWithDescriptor:]  C       AGXMetalA11
+       3        288      96.0   __CFSafelyReallocateWithAllocator in _CFCharacterSetInitCopyingSet  C       CoreFoundation
+       3        240      80.0   NSKeyValueUndefinedSetter                         ObjC    Foundation
+       3        240      80.0   calloc in fetch_cache(bool)                       C       libobjc.A.dylib
+       3        192      64.0   BSAuditToken                                      ObjC    BaseBoard
+       3        192      64.0   CA::Render::Shmem                                 C++     QuartzCore
+       3        192      64.0   _UIFontSystemCacheKey                             ObjC    UIFoundation
+       3        192      64.0   malloc in CADeprecated::CABufferList::New(char const*, CAStreamBasicDescription const&)  C++     libEmbeddedSystemAUs.dylib
+       3        144      48.0   MTLResourceListPool                               ObjC    Metal
+       3        144      48.0   _UICache                                          ObjC    UIFoundation
+       3        112      37.3   malloc in __setenv_locked                         C       libsystem_c.dylib
+       3         96      32.0   BKSHIDEventDeferringToken                         ObjC    BackBoardServices
+       3         96      32.0   BSLogStateCaptureEntry                            ObjC    BaseBoard
+       3         96      32.0   BSServiceQuality                                  ObjC    BoardServices
+       3         96      32.0   BSStateCaptureInvalidator                         ObjC    BaseBoard
+       3         96      32.0   CAImageQueueBuffer                                C++     QuartzCore
+       3         96      32.0   NSConcreteAttributedString                        ObjC    Foundation
+       3         96      32.0   NSMutableOrderedSet                               ObjC    CoreFoundation
+       3         96      32.0   std::__shared_ptr_pointer<APComponent_NSExtension*, std::shared_ptr<APComponent_NSExtension>::__shared_ptr_default_delete<APComponent_NSExtension, APComponent_NSExtension>>  C++     AudioToolboxCore
+       3         48      16.0   Class.data.protocols.lists (protocol_list_t)      C       libobjc.A.dylib
+       3         48      16.0   IOSurface                                         ObjC    IOSurface
+       3         48      16.0   NSNotificationCenter                              ObjC    Foundation
+       3         48      16.0   _NSKVODeallocSentinel                             ObjC    Foundation
+       3         48      16.0   _UIVisualStyleRegistry                            ObjC    UIKitCore
+       3         48      16.0   malloc in CFRunLoopRunSpecific                    C       CoreFoundation
+       3         48      16.0   malloc in __CFRunLoopCreate                       C       CoreFoundation
+       3         48      16.0   malloc in _newBOMTree                             C       CoreUI
+       3         48      16.0   malloc in ausdk::AUIOElement::AUIOElement(ausdk::AUBase&)  C++     libEmbeddedSystemAUs.dylib
+       3         48      16.0   malloc in ausdk::AUScope::SetNumberOfElements(unsigned int)  C++     libEmbeddedSystemAUs.dylib
+       3         48      16.0   malloc in uprv_strdup                             C       libicucore.A.dylib
+       2      32784   16392.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppGenericMethod const*> const, MethodInfo*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppGenericMethod const*> const, MethodInfo*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppGenericMethod const*> const, MethodInfo*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppGenericMethod const*> const, MethodInfo*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppGenericMethod const*> const, MethodInfo*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppGenericMethod const*> const, MethodInfo*>>> const&)  C++     UnityFramework
+       2      32768   16384.0   malloc in IOGPUResourceListInit                   C       IOGPU
+       2      16384    8192.0   memalign in IOGPUMetalSuballocatorHeap::Allocator<IOGPUMetalSuballocatorHeap::Buffer>::allocate(unsigned long)  C++     IOGPU
+       2      13312    6656.0   malloc in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++     UnityFramework
+       2      10240    5120.0   malloc in objc::detail::DenseSetPair<char const*>* objc::DenseMapBase<objc::DenseMap<char const*, objc::detail::DenseSetEmpty, objc::DenseMapValueInfo<objc::detail::DenseSetEmpty>, objc::DenseMapInfo<char const*>, objc::detail::DenseSetPair<char const*>>, char const*, objc::detail::DenseSetEmpty, objc::DenseMapValueInfo<objc::detail::DenseSetEmpty>, objc::DenseMapInfo<char const*>, objc::detail::DenseSetPair<char const*>>::InsertIntoBucketImpl<char const*>(char const* const&, char const* const&, objc::detail::DenseSetPair<char const*>*)  C++     libobjc.A.dylib
+       2       7680    3840.0   realloc in _CFXNotificationRegistrarAddName       C       CoreFoundation
+       2       6656    3328.0   realloc in fscache_open_worker                    C       libCoreFSCache.dylib
+       2       4608    2304.0   calloc in CGGlyphBuilderLockBitmaps               C       CoreGraphics
+       2       4608    2304.0   malloc in invocation function for block in AGX::RenderIndirectExecutionContextGen2<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::getRangeExecutionVariant(AGX::G10::Device*)  C++     AGXMetalA11
+       2       4608    2304.0   malloc in invocation function for block in AGX::RenderIndirectExecutionContextGen2<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::getVDMPatchUpVariant(AGX::G10::Device*)  C++     AGXMetalA11
+       2       4096    2048.0   malloc in TFont::InitASCIIDataCache() const       C++     CoreText
+       2       4096    2048.0   malloc in allocElement                            C       Metal
+       2       4096    2048.0   malloc in invocation function for block in AGX::G10::BackgroundObjectProgramVariant* AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::tryFindOrCreateDriverProgramVariant<AGX::G10::BackgroundObjectProgramVariant, AGX::BackgroundObjectProgramKey, AGX::G10::BackgroundObjectProgram>(AGX::G10::BackgroundObjectProgram*, AGX::BackgroundObjectProgramKey const&)  C++     AGXMetalA11
+       2       3072    1536.0   CMMotionManagerInternal                           ObjC    CoreMotion
+       2       3072    1536.0   malloc in invocation function for block in AGX::G10::EndOfTileProgramVariant* AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::tryFindOrCreateDriverProgramVariant<AGX::G10::EndOfTileProgramVariant, AGX::EndOfTileProgramKey, AGX::G10::EndOfTileProgram>(AGX::G10::EndOfTileProgram*, AGX::EndOfTileProgramKey const&)  C++     AGXMetalA11
+       2       2960    1480.0   malloc in invocation function for block in AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::createTGOptimizationDriverShaderAndBufferIfNeeded(AGXA11FamilyDevice*)  C++     AGXMetalA11
+       2       2128    1064.0   __NSXPCInterfaceProxy_GCRemoteDaemonProxy         ObjC    Foundation
+       2       2096    1048.0   AGX::BackgroundObjectProgramKey                   C++     AGXMetalA11
+       2       1856     928.0   AGXA11FamilyCommandQueue                          ObjC    AGXMetalA11
+       2       1600     800.0   malloc in TPerThreadLRUCache<TRequestCacheNode, (ThreadSpecificKey)3, 16ul>::TPerThreadLRUCache()  C++     CoreText
+       2       1344     672.0   realloc in ResizeRawMemory(void*, unsigned int, unsigned char)  C       libFontParser.dylib
+       2       1280     640.0   AUConverterInputElement                           C++     libEmbeddedSystemAUs.dylib
+       2       1184     592.0   malloc in TFPFont::GetHVARScalars(THVARTable const&) const  C++     libFontParser.dylib
+       2       1056     528.0   UIScrollViewPanGestureRecognizer                  ObjC    UIKitCore
+       2       1056     528.0   UIToolbar                                         ObjC    UIKitCore
+       2       1056     528.0   _UIToolbarContentView                             ObjC    UIKitCore
+       2       1024     512.0   calloc in object_table_rehash                     C       CoreAutoLayout
+       2        992     496.0   UIDimmingView                                     ObjC    UIKitCore
+       2        992     496.0   malloc in _LSRegisterFilePropertyProvider         C       CoreServices
+       2        960     480.0   _UITextLayoutCanvasView                           ObjC    UIKitCore
+       2        896     448.0   NSISEngine                                        ObjC    CoreAutoLayout
+       2        864     432.0   _UIButtonBarStackView                             ObjC    UIKitCore
+       2        784     392.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass*> const, Il2CppClass*>>> const&)  C++     UnityFramework
+       2        768     384.0   _UIPointerInteractionAssistantEffectContainerView  ObjC    UIKitCore
+       2        752     376.0   malloc in google::sparsegroup<std::pair<KeyWrapper<FieldInfo*> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<FieldInfo*> const, int>>>::set_aux(unsigned short, google::integral_constant<bool, false>)  C++     UnityFramework
+       2        672     336.0   _UITouchDurationObservingGestureRecognizer        ObjC    UIKitCore
+       2        608     304.0   CADisplayLink._impl (malloc)                      C       QuartzCore
+       2        608     304.0   NSTextLayoutFragment                              ObjC    UIFoundation
+       2        608     304.0   NSTextLayoutManager                               ObjC    UIFoundation
+       2        608     304.0   UIHoverGestureRecognizer                          ObjC    UIKitCore
+       2        608     304.0   _UIZoomEdgeFeedbackGenerator                      ObjC    UIKitCore
+       2        592     296.0   SecTask                                           CFType  Security
+       2        576     288.0   Resampler2                                        C++     AudioToolboxCore
+       2        576     288.0   UIScrollViewDelayedTouchesBeganGestureRecognizer  ObjC    UIKitCore
+       2        576     288.0   _UISystemGestureGateGestureRecognizer             ObjC    UIKitCore
+       2        544     272.0   UITextInputController                             ObjC    UIKitCore
+       2        544     272.0   _UIDragAutoScrollGestureRecognizer                ObjC    UIKitCore
+       2        512     256.0   CADisplayTimer                                    CFType  QuartzCore
+       2        512     256.0   NSTextLineFragment                                ObjC    UIFoundation
+       2        512     256.0   calloc in os_set_32_ptr_init                      C       libsystem_collections.dylib
+       2        512     256.0   calloc in os_set_64_ptr_init                      C       libsystem_collections.dylib
+       2        512     256.0   malloc in dyld4::APIs::setErrorString(char const*, ...)  C++     dyld
+       2        512     256.0   memalign in IOGPUMetalSuballocatorHeap::Allocator<short>::allocate(unsigned long)  C++     IOGPU
+       2        480     240.0   FBSDisplayConfiguration                           ObjC    FrontBoardServices
+       2        480     240.0   _UIButtonBar                                      ObjC    UIKitCore
+       2        480     240.0   calloc in fscache_open_with_key                   C       libCoreFSCache.dylib
+       2        480     240.0   malloc in acv2::AudioConverterChain::PostBuild()  C++     AudioToolboxCore
+       2        448     224.0   UILayoutGuide                                     ObjC    UIKitCore
+       2        448     224.0   malloc in TFPFont::TFPFont(TFPFont const&, unsigned long, CGFontVariation const*, long, unsigned short, std::unordered_map<unsigned short, TFontNameString>*)  C++     libFontParser.dylib
+       2        416     208.0   MTLRenderPassDescriptorInternal                   ObjC    Metal
+       2        416     208.0   NSRunStorage._runs (struct _NSRunBlock)           C       UIFoundation
+       2        416     208.0   _UIClickPresentationInteraction                   ObjC    UIKitCore
+       2        416     208.0   _UIEdgeFeedbackGeneratorConfiguration             ObjC    UIKitCore
+       2        416     208.0   _UIOrderedLayoutArrangement                       ObjC    UIKitCore
+       2        416     208.0   malloc in wireless_diagnostics::google::protobuf::DescriptorPool::DescriptorPool(wireless_diagnostics::google::protobuf::DescriptorDatabase*, wireless_diagnostics::google::protobuf::DescriptorPool::ErrorCollector*)  C++     libprotobuf.dylib
+       2        400     200.0   NSSet (Storage)                                   C       CoreFoundation
+       2        384     192.0   CFStorage                                         CFType  CoreFoundation
+       2        384     192.0   TTrueTypeScaler                                   C++     libFontParser.dylib
+       2        384     192.0   _UIButtonBarButtonVisualProviderIOS               ObjC    UIKitCore
+       2        352     176.0   ausdk::AUOutputElement                            C++     libEmbeddedSystemAUs.dylib
+       2        352     176.0   malloc in LI_ils_create                           C       libsystem_info.dylib
+       2        352     176.0   malloc in TBaseFont::NthLookup<OTL::GPOS>(OTL::GPOS const&, unsigned int) const  C++     CoreText
+       2        320     160.0   CA::Display::DisplayLink                          C++     QuartzCore
+       2        320     160.0   MTLCompilerFSCache                                C++     Metal
+       2        320     160.0   _UIDragInteractionLongPressDriver                 ObjC    UIKitCore
+       2        288     144.0   CAMetalDrawable                                   ObjC    QuartzCore
+       2        288     144.0   _UIAlignedLayoutArrangement                       ObjC    UIKitCore
+       2        288     144.0   malloc in GetTable()                              C       CoreText
+       2        288     144.0   malloc in std::basic_string<char>::append(char const*, unsigned long)  C++     libc++.1.dylib
+       2        256     128.0   THVARTable                                        C++     libFontParser.dylib
+       2        256     128.0   UIApplicationSceneSettings                        ObjC    UIKitCore
+       2        256     128.0   calloc in ripc_Initialize                         C       CoreGraphics
+       2        256     128.0   malloc in cvmsNewPool                             C       libCoreFSCache.dylib
+       2        240     120.0   calloc in TSplicedFont::EvalComponents(__CFArray const*)  C++     CoreText
+       2        240     120.0   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::BlitComputeArgumentTable, 6ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+       2        240     120.0   malloc in AGX::ProgramVariantESLState<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ClearVisibilityArgumentTable, 6ul>::ProgramVariantESLState(AGX::ProgramVariantType, AGX::G10::Device&, AGCDeserializedReply const&, std::basic_string<char> const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, AGX::USCProfileControlNop<AGX::G10::Encoders, AGX::G10::Classes> const*, bool, bool, bool)  C++     AGXMetalA11
+       2        224     112.0   CGColorTransform                                  CFType  CoreGraphics
+       2        224     112.0   NSTextViewportLayoutController                    ObjC    UIFoundation
+       2        224     112.0   _UIHIDTransformer                                 ObjC    UIKitCore
+       2        224     112.0   _UIPointerInteractionAssistant                    ObjC    UIKitCore
+       2        224     112.0   malloc in cvmsFreeBlockFromNewHeap                C       libCoreFSCache.dylib
+       2        208     104.0   malloc in TOpenTypePositioningEngine::PositionRuns(SyncState&, KerningStatus&)  C++     CoreText
+       2        208     104.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<MethodInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<MethodInfo const*, Il2CppClass*>> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<MethodInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<MethodInfo const*, Il2CppClass*>> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<MethodInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<MethodInfo const*, Il2CppClass*>> const, unsigned long>>> const&)  C++     UnityFramework
+       2        192      96.0   BSXPCServiceConnectionMessage                     ObjC    BoardServices
+       2        192      96.0   MTLRenderPassColorAttachmentDescriptorArrayInternal  ObjC    Metal
+       2        192      96.0   NSClassicMapTable                                 ObjC    Foundation
+       2        192      96.0   NSISEngine._rowTables (malloc)                    C       CoreAutoLayout
+       2        192      96.0   NSLock                                            ObjC    Foundation
+       2        192      96.0   NSParagraphStyle                                  ObjC    UIFoundation
+       2        192      96.0   NSRunStorage                                      ObjC    UIFoundation
+       2        192      96.0   UIBarButtonItemGroup                              ObjC    UIKitCore
+       2        192      96.0   UITextCheckingController                          ObjC    UIKitCore
+       2        192      96.0   _UITextKit2LayoutController                       ObjC    UIKitCore
+       2        192      96.0   _UIToolbarVisualProviderModernIOS                 ObjC    UIKitCore
+       2        192      96.0   calloc in CGColorTransformCreate                  C       CoreGraphics
+       2        160      80.0   BSServiceConnection                               ObjC    BoardServices
+       2        160      80.0   BSServiceConnectionEndpointMonitor                ObjC    BoardServices
+       2        160      80.0   FBSDisplayMode                                    ObjC    FrontBoardServices
+       2        160      80.0   NSISEngine._colTables (malloc)                    C       CoreAutoLayout
+       2        160      80.0   NSISObjectiveLinearExpression                     ObjC    CoreAutoLayout
+       2        160      80.0   NSKeyValueUndefinedGetter                         ObjC    Foundation
+       2        160      80.0   PTSettingsClassStructure                          ObjC    PrototypeTools
+       2        160      80.0   UISApplicationSupportDisplayEdgeInfo              ObjC    UIKitServices
+       2        160      80.0   _NSCachedAttributedString                         ObjC    UIFoundation
+       2        160      80.0   _UILongPressTimeoutClickInteractionDriver         ObjC    UIKitCore
+       2        160      80.0   calloc in _dispatch_source_data_create            C       libdispatch.dylib
+       2        160      80.0   malloc in _CFBundleGetStringsSources              C       CoreFoundation
+       2        128      64.0   BSXPCCoder                                        ObjC    BaseBoard
+       2        128      64.0   BSXPCServiceConnectionRootClientEndpointContext   ObjC    BoardServices
+       2        128      64.0   CFBasicHash                                       CFType  Foundation
+       2        128      64.0   CFPrefsSource                                     ObjC    CoreFoundation
+       2        128      64.0   FBSDisplayIdentity                                ObjC    FrontBoardServices
+       2        128      64.0   NSISRestrictedToNonNegativeMarkerVariable         ObjC    CoreAutoLayout
+       2        128      64.0   NSRunLoop                                         ObjC    CoreFoundation
+       2        128      64.0   NSStorage                                         ObjC    UIFoundation
+       2        128      64.0   RBSInheritance                                    ObjC    RunningBoardServices
+       2        128      64.0   UIDynamicCatalogSystemColor                       ObjC    UIKitCore
+       2        128      64.0   malloc in TBaseFont::AcquireBMPDataCache() const  C++     CoreText
+       2        128      64.0   malloc in wireless_diagnostics::google::protobuf::InsertIfNotPresent<std::map<std::basic_string<char>, std::pair<void const*, int>>, std::basic_string<char>, std::pair<void const*, int>>(std::map<std::basic_string<char>, std::pair<void const*, int>>*, std::basic_string<char> const&, std::pair<void const*, int> const&)  C++     libprotobuf.dylib
+       2         96      48.0   BSProcessHandle                                   ObjC    BaseBoard
+       2         96      48.0   BSServiceConnectionEndpoint                       ObjC    BoardServices
+       2         96      48.0   BSServiceInterface                                ObjC    BoardServices
+       2         96      48.0   BSXPCServiceConnectionChildContext                ObjC    BoardServices
+       2         96      48.0   BSXPCServiceConnectionPeer                        ObjC    BoardServices
+       2         96      48.0   FBSSceneIdentityToken                             ObjC    FrontBoardServices
+       2         96      48.0   MTLRenderPassSampleBufferAttachmentDescriptorArrayInternal  ObjC    Metal
+       2         96      48.0   NSAttributeDictionary                             ObjC    UIFoundation
+       2         96      48.0   NSBigMutableString                                ObjC    Foundation
+       2         96      48.0   NSConcreteNotifyingMutableAttributedString        ObjC    UIFoundation
+       2         96      48.0   NSHashTable.slice.internalProps (struct NSSliceInternalProperties)  C       Foundation
+       2         96      48.0   NSHashTable.slice.personalityProps (struct NSSliceExternalPersonalityProperties)  C       Foundation
+       2         96      48.0   OS_xpc_array                                      ObjC    libxpc.dylib
+       2         96      48.0   RBSAssertionIdentifier                            ObjC    RunningBoardServices
+       2         96      48.0   RBSTarget                                         ObjC    RunningBoardServices
+       2         96      48.0   UIActivityContinuationManager                     ObjC    UIKitCore
+       2         96      48.0   UISApplicationSupportDisplayEdgeInsetsWrapper     ObjC    UIKitServices
+       2         96      48.0   UISDisplayContext                                 ObjC    UIKitServices
+       2         96      48.0   UISheetPresentationControllerDetent               ObjC    UIKitCore
+       2         96      48.0   UIWindowLayer                                     ObjC    UIKitCore
+       2         96      48.0   _UIButtonBarLayoutMetrics                         ObjC    UIKitCore
+       2         96      48.0   _UIPointerInteractionHoverDriver                  ObjC    UIKitCore
+       2         96      48.0   _UIPointerInteractionPencilHoverDriver            ObjC    UIKitCore
+       2         96      48.0   _UITextKitTextRange                               ObjC    UIKitCore
+       2         96      48.0   _UITextViewContentPadding                         ObjC    UIKitCore
+       2         96      48.0   _UIWindowTransformLayer                           ObjC    UIKitCore
+       2         96      48.0   cacheStrike                                       C++     libFontParser.dylib
+       2         96      48.0   malloc in invocation function for block in MTLCompilerConnectionManagerPrivate::registerCompilerPlugin(char const*, NSObject<OS_dispatch_data>*)  C++     Metal
+       2         96      48.0   memalign in IOGPUMetalSuballocatorHeap::Allocator<std::__tree_node<std::__value_type<unsigned int, short>, void*>>::allocate(unsigned long)  C++     IOGPU
+       2         80      40.0   NSConcreteValue.typeInfo (malloc)                 C       Foundation
+       2         64      32.0   BSZeroingWeakReference                            ObjC    BaseBoard
+       2         64      32.0   CAAudioChannelLayout::RefCountedLayout            C++     libAudioToolboxUtility.dylib
+       2         64      32.0   CADeprecated::XMachPortServicer::DispatchImpl     C++     libAudioToolboxUtility.dylib
+       2         64      32.0   CLPropertyValue                                   ObjC    CoreMotion
+       2         64      32.0   CMMotionManagerInternal.fMotionManagerStatsCollector (unique_ptr<CMMotionManagerStatsCollector>)  C++     CoreMotion
+       2         64      32.0   NSBlockPredicate                                  ObjC    Foundation
+       2         64      32.0   NSHashTable.slice.acquisitionProps (struct NSSliceExternalAcquisitionProperties)  C       Foundation
+       2         64      32.0   NSISEngine._engineVarTable (struct)               C       CoreAutoLayout
+       2         64      32.0   NSISEngine._variablesObservations (struct NSISObjectTable)  C       CoreAutoLayout
+       2         64      32.0   NSOrderedSet                                      ObjC    CoreFoundation
+       2         64      32.0   NSSet                                             ObjC    CoreFoundation
+       2         64      32.0   _BSServiceOutgoingEndpoint                        ObjC    BoardServices
+       2         64      32.0   _CGFontCacheKey                                   ObjC    CoreText
+       2         64      32.0   _NSTextStorageSideData                            ObjC    UIFoundation
+       2         64      32.0   _UIAssertionController                            ObjC    UIKitCore
+       2         64      32.0   _UISheetActiveDetent                              ObjC    UIKitCore
+       2         64      32.0   calloc in create_private_data_with_variations     C       CoreGraphics
+       2         64      32.0   malloc in CA::Context::commit_transaction(CA::Transaction*, double, double*)  C++     QuartzCore
+       2         64      32.0   malloc in Renderer::getOrCreateRenderPipelines(id<MTLDevice>, Renderer::SPiplelinesDescriptor const&)  C++     libMTLHud.dylib
+       2         64      32.0   malloc in ResolveCacheStrike(TStrikeDescription const&)  C       libFontParser.dylib
+       2         64      32.0   malloc in acv2::_AudioConverterNewInternal(AudioStreamBasicDescription const*, AudioStreamBasicDescription const*, unsigned int, AudioClassDescription const*, OpaqueAudioConverter**)  C++     AudioToolboxCore
+       2         64      32.0   malloc in std::vector<TScalerVariation>::__append(unsigned long)  C++     libFontParser.dylib
+       2         64      32.0   std::__shared_ptr_emplace<caulk::mach::unfair_lock>  C++     caulk
+       2         64      32.0   std::__shared_ptr_pointer<MCacheData*, std::shared_ptr<MCacheData>::__shared_ptr_default_delete<MCacheData, MCacheData>>  C++     libFontParser.dylib
+       2         48      24.0   calloc in si_module_config_modules_for_category   C       libsystem_info.dylib
+       2         48      24.0   malloc in edr_state_for_display(unsigned int)     C       QuartzCore
+       2         48      24.0   malloc in wireless_diagnostics::google::protobuf::MessageFactory::InternalRegisterGeneratedFile(char const*, void (*)(std::basic_string<char> const&))  C++     libprotobuf.dylib
+       2         48      24.0   malloc in wireless_diagnostics::google::protobuf::internal::InitShutdownFunctions()  C++     libprotobuf-lite.dylib
+       2         32      16.0   CADisplayLink                                     ObjC    QuartzCore
+       2         32      16.0   CMMotionManager                                   ObjC    CoreMotion
+       2         32      16.0   NSOrderedSet.cow (struct __cow_state_t)           C       CoreFoundation
+       2         32      16.0   NSSet.cow (struct __cow_state_t)                  C       CoreFoundation
+       2         32      16.0   _GCDisposable                                     ObjC    GameControllerFoundation
+       2         32      16.0   _UIAssistantEntry                                 ObjC    UIKitCore
+       2         32      16.0   _UITextInputControllerLayoutManagerConnection     ObjC    UIKitCore
+       2         32      16.0   _UIWeakReference                                  ObjC    UIKitCore
+       2         32      16.0   malloc in -[CADisplayLink addToRunLoop:forMode:]  C       QuartzCore
+       2         32      16.0   malloc in -[CAMetalLayer init]                    C       QuartzCore
+       2         32      16.0   malloc in CA::Display::Display::new_display_link(__CFRunLoop*, X::List<__CFString const*> const*, unsigned long long)  C++     QuartzCore
+       2         32      16.0   malloc in NSCreateMapTableWithZone                C       Foundation
+       2         32      16.0   malloc in TConcreteFontScaler::GetVariationValues(unsigned long) const  C++     libFontParser.dylib
+       2         32      16.0   malloc in caulk::concurrent::guarded_lookup_hash_table<unsigned int, BaseOpaqueObject*, (caulk::concurrent::guarded_lookup_hash_table_options)0>::_addOrReplace(unsigned int, BaseOpaqueObject*, bool)  C++     libAudioToolboxUtility.dylib
+       2         32      16.0   malloc in cvmsPoolInsertHeap                      C       libCoreFSCache.dylib
+       2         32      16.0   malloc in std::vector<CA::Display::DisplayLinkItem*>::insert(std::__wrap_iter<CA::Display::DisplayLinkItem* const*>, CA::Display::DisplayLinkItem* const&)  C++     QuartzCore
+       2         32      16.0   realloc in LI_get_thread_info                     C       libsystem_info.dylib
+       1     131072  131072.0   memalign in MemoryManager::VirtualAllocator::SetMemoryBlockOwnerAndOffset(int, LowLevelVirtualAllocator::BlockInfo)  C++     UnityFramework
+       1      98304   98304.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppMethodSpecOrGenericMethod> const, Il2CppGenericMethodIndices const*>>> const&)  C++     UnityFramework
+       1      32768   32768.0   calloc in gmt_init                                C       libsystem_c.dylib
+       1      32768   32768.0   calloc in tzsetwall_basic                         C       libsystem_c.dylib
+       1      11264   11264.0   malloc in std::vector<google::sparsegroup<KeyWrapper<Il2CppGenericClass*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericClass*>>>, google::libc_allocator_with_realloc<google::sparsegroup<KeyWrapper<Il2CppGenericClass*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericClass*>>>>>::__append(unsigned long, google::sparsegroup<KeyWrapper<Il2CppGenericClass*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericClass*>>> const&)  C++     UnityFramework
+       1      11264   11264.0   malloc in std::vector<google::sparsegroup<KeyWrapper<Il2CppGenericInst const*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericInst const*>>>, google::libc_allocator_with_realloc<google::sparsegroup<KeyWrapper<Il2CppGenericInst const*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericInst const*>>>>>::__append(unsigned long, google::sparsegroup<KeyWrapper<Il2CppGenericInst const*>, (unsigned short)48, google::libc_allocator_with_realloc<KeyWrapper<Il2CppGenericInst const*>>> const&)  C++     UnityFramework
+       1      10240   10240.0   malloc in __UILogCategoryGetNode                  C       UIKitCore
+       1       9216    9216.0   calloc in initAtoms                               C       QuartzCore
+       1       8192    8192.0   malloc in OTL::Lookup::PopulateIgnoreSet(OTL::GDEF const&)  C++     CoreText
+       1       7680    7680.0   calloc in W8_mark_constmask                       C       CoreGraphics
+       1       5120    5120.0   malloc in TLockedLRUCache<TFontCacheNode, 32ul>::CreateCache()  C++     libFontParser.dylib
+       1       4608    4608.0   _MTLDeviceFeatureQueries                          ObjC    Metal
+       1       4608    4608.0   calloc in __si_module_static_cache_block_invoke   C       libsystem_info.dylib
+       1       4608    4608.0   malloc in _NXMapRehash(_NXMapTable*)              C       libobjc.A.dylib
+       1       4096    4096.0   realloc in cache_t::collect_free(bucket_t*, unsigned int)  C++     libobjc.A.dylib
+       1       3584    3584.0   HTPrefs._prefInitList (struct HTPrefInit)         C       HangTracer
+       1       3072    3072.0   AGXA11Device._buffer_suballocator (struct IOGPUMetalSuballocator)  C       AGXMetalA11
+       1       3072    3072.0   malloc in -[_UIBoundingPathBitmap initWithCoder:]  C       UIKitCore
+       1       3072    3072.0   malloc in MountInfoPrepare                        C       CoreServicesInternal
+       1       3072    3072.0   malloc in esfm_CreateFont                         C       libMTLHud.dylib
+       1       3072    3072.0   malloc in std::vector<TVariationInstance>::reserve(unsigned long)  C++     libFontParser.dylib
+       1       3072    3072.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::metadata::Il2CppSignature> const, int>>> const&)  C++     UnityFramework
+       1       2560    2560.0   MTLCompilerConnectionManagerPrivate               C++     Metal
+       1       2560    2560.0   UIFieldEditor                                     ObjC    UIKitCore
+       1       2560    2560.0   UITextView                                        ObjC    UIKitCore
+       1       2048    2048.0   AGXA11Device                                      ObjC    AGXMetalA11
+       1       2048    2048.0   AGXA11Device._impl (malloc)                       C       AGXMetalA11
+       1       2048    2048.0   calloc in _os_set_32_ptr_rehash                   C       libsystem_collections.dylib
+       1       2048    2048.0   malloc in AudioComponentVector::insertSorted(std::__wrap_iter<std::shared_ptr<APComponent>*>, std::shared_ptr<APComponent> const&)  C++     AudioToolboxCore
+       1       2048    2048.0   malloc in CGFontIndexMapAddIndex                  C       CoreGraphics
+       1       2048    2048.0   malloc in invocation function for block in AGX::G10::BlitComputeProgramVariant* AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::findOrCreateDriverProgramVariant<AGX::G10::BlitComputeProgramVariant, AGX::BlitComputeProgramKey, AGX::G10::BlitComputeProgram>(AGX::G10::BlitComputeProgram*, AGX::BlitComputeProgramKey const&)  C++     AGXMetalA11
+       1       1536    1536.0   AGX::BlitComputeProgramKey                        C++     AGXMetalA11
+       1       1536    1536.0   AGX::BlitFastClearProgramKey                      C++     AGXMetalA11
+       1       1536    1536.0   AGX::BlitFragmentProgramKey                       C++     AGXMetalA11
+       1       1536    1536.0   AGX::BlitSparseProgramKey                         C++     AGXMetalA11
+       1       1536    1536.0   AGX::BlitVertexProgramKey                         C++     AGXMetalA11
+       1       1536    1536.0   AGX::ComputeControlFlowPredicateProgramKey        C++     AGXMetalA11
+       1       1536    1536.0   AGX::TessellatorBucketedComputeInstanceCountsProgramKey  C++     AGXMetalA11
+       1       1536    1536.0   AGX::TessellatorBucketedEmitDrawCommandsProgramKey  C++     AGXMetalA11
+       1       1536    1536.0   AGX::TessellatorNonBucketedEmitDrawCommandsProgramKey  C++     AGXMetalA11
+       1       1536    1536.0   AGX::TileDispatchVertexProgramKey                 C++     AGXMetalA11
+       1       1536    1536.0   AdjustableWidthTextField                          ObjC    UnityFramework
+       1       1536    1536.0   _UISheetLayoutInfo                                ObjC    UIKitCore
+       1       1536    1536.0   malloc in _duplocale                              C       libsystem_c.dylib
+       1       1536    1536.0   malloc in ausdk::APFactory<ausdk::AUOutputLookup, AURemoteIO>::Factory(AudioComponentDescription const*)  C++     libEmbeddedSystemAUs.dylib
+       1       1536    1536.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppType const*> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppType const*> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppType const*> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppType const*> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppType const*> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppType const*> const, unsigned long>>> const&)  C++     UnityFramework
+       1       1536    1536.0   memalign in audio::ControlHeader::ControlHeader(audio::ConcurrentHandleAllocator&)  C++     UnityFramework
+       1       1024    1024.0   calloc in SetUpProgramPtrs(fsg_SplineKey*)        C       libFontParser.dylib
+       1       1024    1024.0   calloc in _os_set_str_ptr_rehash                  C       libsystem_collections.dylib
+       1       1024    1024.0   malloc in IOGPUDeviceCreateWithAPIProperty        C       IOGPU
+       1       1008    1008.0   NSConcreteMutableData (Bytes Storage)             C       Foundation
+       1        928     928.0   UnityDefaultViewController                        ObjC    UnityFramework
+       1        864     864.0   UIWindow                                          ObjC    UIKitCore
+       1        800     800.0   malloc in TLockedLRUCache<TTableCacheNode, 16ul>::CreateCache()  C++     libFontParser.dylib
+       1        768     768.0   NSKVONotifying_AVAudioSession._impl (malloc)      C       AudioSession
+       1        768     768.0   realloc in _CFXNotificationRegistrarAddObject     C       CoreFoundation
+       1        688     688.0   malloc in __CGColorSpaceCreateWithName_block_invoke  C       CoreGraphics
+       1        608     608.0   UITextSelectionView                               ObjC    UIKitCore
+       1        608     608.0   malloc in (anonymous namespace)::TSingleAttrDescriptorCache::TSingleAttrDescriptorCache()  C++     CoreText
+       1        560     560.0   UIDropShadowView                                  ObjC    UIKitCore
+       1        560     560.0   _UIRootPresentationController                     ObjC    UIKitCore
+       1        544     544.0   CUICommonAssetStorage                             ObjC    CoreUI
+       1        544     544.0   _UIPanOrFlickGestureRecognizer                    ObjC    UIKitCore
+       1        544     544.0   _UITextContainerView                              ObjC    UIKitCore
+       1        528     528.0   calloc in get_glyph_ideal_advances                C       CoreGraphics
+       1        528     528.0   malloc in std::vector<std::pair<OTL::LookupSubtable const*, OTL::Coverage>, TInlineBufferAllocator<std::pair<OTL::LookupSubtable const*, OTL::Coverage>, 4ul>>::vector<std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>>(std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>, std::enable_if<__is_cpp17_forward_iterator<std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>>::value && is_constructible<std::pair<OTL::LookupSubtable const*, OTL::Coverage>, std::iterator_traits<std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>>::reference>::value, std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>>::type)  C++     CoreText
+       1        512     512.0   calloc in _CFRuntimeRegisterClass                 C       CoreFoundation
+       1        512     512.0   calloc in os_map_64_init                          C       libsystem_collections.dylib
+       1        496     496.0   UIVariableDelayLoupeGesture                       ObjC    UIKitCore
+       1        496     496.0   _UIDragLiftGestureRecognizer                      ObjC    UIKitCore
+       1        496     496.0   _UIDragLiftPointerGestureRecognizer               ObjC    UIKitCore
+       1        496     496.0   acv2::AudioConverterChain                         C++     AudioToolboxCore
+       1        480     480.0   GfxDeviceWorkerExt                                C++     UnityFramework
+       1        480     480.0   malloc in __CFGetConverter                        C       CoreFoundation
+       1        464     464.0   UIApplication                                     ObjC    UIKitCore
+       1        464     464.0   UITransitionView                                  ObjC    UIKitCore
+       1        464     464.0   _CTNativeGlyphStorage                             ObjC    CoreText
+       1        464     464.0   _GCControllerManagerAppClient                     ObjC    GameController
+       1        464     464.0   _UITextLayoutFragmentView                         ObjC    UIKitCore
+       1        448     448.0   CUICommonAssetStorage._header (struct _carheader)  C       CoreUI
+       1        448     448.0   calloc in RIPLayerCreateWithData                  C       CoreGraphics
+       1        448     448.0   calloc in __si_module_static_search_block_invoke  C       libsystem_info.dylib
+       1        448     448.0   malloc in __ColorSyncProfileCreateWithName_block_invoke  C       ColorSync
+       1        432     432.0   _UITextFieldRoundedRectBackgroundViewNeue         ObjC    UIKitCore
+       1        416     416.0   UIWindowScene                                     ObjC    UIKitCore
+       1        416     416.0   UnityView                                         ObjC    UnityFramework
+       1        416     416.0   std::__shared_ptr_emplace<caulk::alloc::multi_free_list<caulk::alloc::cascading_allocator<caulk::alloc::chunk_allocator<caulk::alloc::global_page_cache, caulk::alloc::serial_allocator, caulk::alloc::embed_block_memory, 16384ul>>, caulk::concurrent::details::node_allocator<caulk::concurrent::details::skiplist_node<unsigned long, caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>::node_impl<caulk::alloc::tree_allocator<caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>>::node_header, caulk::alloc::embed_block_memory>*>, 10ul, caulk::concurrent::intrusive_single_link_member<caulk::concurrent::details::skiplist_node<unsigned long, caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>::node_impl<caulk::alloc::tree_allocator<caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>>::node_header, caulk::alloc::embed_block_memory>*>, &caulk::concurrent::details::skiplist_node<unsigned long, caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>::node_impl<caulk::alloc::tree_allocator<caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>>::node_header, caulk::alloc::embed_block_memory>*>::next_free>, caulk::concurrent::skiplist<unsigned long, caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>::node_impl<caulk::alloc::tree_allocator<caulk::alloc::chunk_allocator<caulk::alloc::page_allocator, caulk::alloc::bitmap_allocator, caulk::alloc::embed_block_memory, 16384ul, 16ul, 6ul, 1ul>>::node_header, caulk::alloc::embed_block_memory>*, 10>::recycler_observer>::size_generator, 8ul, 1ul, -1l>>  C++     caulk
+       1        416     416.0   std::__shared_ptr_emplace<caulk::alloc::multi_free_list<caulk::alloc::cascading_allocator<caulk::alloc::chunk_allocator<caulk::alloc::global_page_cache, caulk::alloc::serial_allocator, caulk::alloc::embed_block_memory, 16384ul>>, caulk::concurrent::details::node_allocator<caulk::concurrent::details::skiplist_node<void*, caulk::alloc::detail::tracked_block>, 10ul, caulk::concurrent::intrusive_single_link_member<caulk::concurrent::details::skiplist_node<void*, caulk::alloc::detail::tracked_block>, &caulk::concurrent::details::skiplist_node<void*, caulk::alloc::detail::tracked_block>::next_free>, caulk::concurrent::skiplist<void*, caulk::alloc::detail::tracked_block, 10>::recycler_observer>::size_generator, 8ul, 1ul, -1l>>  C++     caulk
+       1        400     400.0   UITextMagnifierTimeWeightedPoint                  ObjC    UIKitCore
+       1        400     400.0   _UITextLayoutView                                 ObjC    UIKitCore
+       1        384     384.0   KeyboardDelegate                                  ObjC    UnityFramework
+       1        384     384.0   UIView                                            ObjC    UIKitCore
+       1        384     384.0   calloc in SincKernelFactory::ReferenceSincKernel(int, int, double, double)  C++     libAudioToolboxUtility.dylib
+       1        384     384.0   malloc in TASCIIDataCache::InitProps()            C++     CoreText
+       1        368     368.0   CUICommonAssetStorage._bitmapKeydb (malloc)       C       CoreUI
+       1        368     368.0   CUICommonAssetStorage._facetKeysdb (malloc)       C       CoreUI
+       1        368     368.0   CUICommonAssetStorage._imagedb (malloc)           C       CoreUI
+       1        368     368.0   HTPrefs                                           ObjC    HangTracer
+       1        368     368.0   _UIKeyboardChangedInformation                     ObjC    UIKitCore
+       1        352     352.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<il2cpp::vm::InternedString> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::vm::InternedString> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<il2cpp::vm::InternedString> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::vm::InternedString> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<il2cpp::vm::InternedString> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<il2cpp::vm::InternedString> const, unsigned long>>> const&)  C++     UnityFramework
+       1        336     336.0   AGXBuffer                                         ObjC    AGXMetalA11
+       1        336     336.0   NSCoreTypesetter._reserved (malloc)               C       UIFoundation
+       1        336     336.0   UITapAndAHalfRecognizer                           ObjC    UIKitCore
+       1        336     336.0   _UICascadingTextStorage                           ObjC    UIKitCore
+       1        320     320.0   NSConcreteTextStorage                             ObjC    UIFoundation
+       1        320     320.0   UITextMultiTapRecognizer                          ObjC    UIKitCore
+       1        320     320.0   UITextTapRecognizer                               ObjC    UIKitCore
+       1        304     304.0   DisplayConnection._surface (struct UnityDisplaySurfaceBase)  C       UnityFramework
+       1        304     304.0   UIScreen                                          ObjC    UIKitCore
+       1        304     304.0   _UIDragAddItemsGesture                            ObjC    UIKitCore
+       1        288     288.0   CGContextDelegate                                 CFType  CoreGraphics
+       1        288     288.0   UIKeyboardSceneDelegate                           ObjC    UIKitCore
+       1        288     288.0   UITextInteractionAssistant                        ObjC    UIKitCore
+       1        288     288.0   _UISimplePressGestureRecognizer                   ObjC    UIKitCore
+       1        272     272.0   APComponentInstance                               C++     AudioToolboxCore
+       1        272     272.0   CAImageQueue                                      CFType  QuartzCore
+       1        272     272.0   NSKVONotifying_CAMetalLayer._priv (malloc)        C       QuartzCore
+       1        272     272.0   UIEventFetcher                                    ObjC    UIKitCore
+       1        272     272.0   UIMotionEvent                                     ObjC    UIKitCore
+       1        256     256.0   UIPhysicalKeyboardEvent                           ObjC    UIKitCore
+       1        256     256.0   _UISecondaryClickDriverGestureRecognizer          ObjC    UIKitCore
+       1        256     256.0   acv2::SampleRateConverter                         C++     AudioToolboxCore
+       1        256     256.0   calloc in BOM_calloc                              C       CoreUI
+       1        256     256.0   calloc in os_set_str_ptr_init                     C       libsystem_collections.dylib
+       1        256     256.0   malloc in -[IOGPUMetalDevice setHwResourcePool:count:]  C       IOGPU
+       1        256     256.0   malloc in AGX::Device<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ObjClasses>::registerConstantSamplerList(AGX::ConstantSamplerList<AGX::G10::Encoders>&)  C++     AGXMetalA11
+       1        256     256.0   malloc in CFBasicHashGetPtrIndex                  C       CoreFoundation
+       1        256     256.0   malloc in __CFBasicHashGetPtrIndex_block_invoke   C       CoreFoundation
+       1        256     256.0   malloc in method_t::setImp(void (*)())            C++     libobjc.A.dylib
+       1        256     256.0   malloc in std::vector<SincKernel*>::reserve(unsigned long)  C++     AudioToolboxCore
+       1        256     256.0   malloc in std::vector<float>::__vallocate[abi:v15006](unsigned long)  C++     libAudioToolboxUtility.dylib
+       1        256     256.0   malloc in std::vector<unsigned short, TInlineBufferAllocator<unsigned short, 64ul>>::reserve(unsigned long)  C++     libFontParser.dylib
+       1        240     240.0   CAContext._impl (malloc)                          C       QuartzCore
+       1        240     240.0   _UIObscurableTextContentStorage                   ObjC    UIKitCore
+       1        240     240.0   _UIRemoteKeyboards                                ObjC    UIKitCore
+       1        240     240.0   malloc in GlobalComponentPluginMgr()              C       AudioToolboxCore
+       1        240     240.0   malloc in currentlocale                           C       libsystem_c.dylib
+       1        224     224.0   UIEventEnvironment                                ObjC    UIKitCore
+       1        224     224.0   UITextDragAssistant                               ObjC    UIKitCore
+       1        224     224.0   UITextSelectionInteraction                        ObjC    UIKitCore
+       1        224     224.0   _CUIRawDataRendition                              ObjC    CoreUI
+       1        224     224.0   _UIKeyWindowEvaluator                             ObjC    UIKitCore
+       1        224     224.0   icu::Locale                                       C++     libicucore.A.dylib
+       1        208     208.0   BKSHIDEventDeliveryManager                        ObjC    BackBoardServices
+       1        208     208.0   CA::Render::ImageQueue                            C++     QuartzCore
+       1        208     208.0   NSRecursiveLock                                   ObjC    Foundation
+       1        208     208.0   NSTextContentStorage                              ObjC    UIFoundation
+       1        208     208.0   RIOServer                                         C++     libEmbeddedSystemAUs.dylib
+       1        208     208.0   TTrueTypeFontLongDataHandler                      C++     libFontParser.dylib
+       1        208     208.0   calloc in CGFontGetAutohinter                     C       CoreGraphics
+       1        208     208.0   malloc in APComponent::newInstance(unsigned int, bool, void (OpaqueAudioComponentInstance*, int) block_pointer)  C++     AudioToolboxCore
+       1        208     208.0   wireless_diagnostics::google::protobuf::FileDescriptorProto  C++     libprotobuf.dylib
+       1        192     192.0   CGContext                                         CFType  CoreGraphics
+       1        192     192.0   MTLRenderPassColorAttachmentDescriptorInternal    ObjC    Metal
+       1        192     192.0   MTLRenderPassDepthAttachmentDescriptorInternal    ObjC    Metal
+       1        192     192.0   MTLRenderPassStencilAttachmentDescriptorInternal  ObjC    Metal
+       1        192     192.0   TGlyphOutlineDictionaryCache<64ul, 512ul>         C++     libFontParser.dylib
+       1        192     192.0   UITextRefinementInteraction                       ObjC    UIKitCore
+       1        192     192.0   _UIContextMenuInteractionBasedTextContextInteraction  ObjC    UIKitCore
+       1        192     192.0   _UIKeyboardBasedTextSelectionGestureController    ObjC    UIKitCore
+       1        192     192.0   calloc in CGGStateCreate                          C       CoreGraphics
+       1        192     192.0   calloc in ripc_DrawRects                          C       CoreGraphics
+       1        192     192.0   calloc in ripc_GetRenderingState                  C       CoreGraphics
+       1        192     192.0   malloc in std::vector<(anonymous namespace)::FeatureMapEntry, TInlineBufferAllocator<(anonymous namespace)::FeatureMapEntry, 10ul>>::push_back[abi:v15006]((anonymous namespace)::FeatureMapEntry const&)  C++     CoreText
+       1        176     176.0   UIDragInteraction                                 ObjC    UIKitCore
+       1        176     176.0   _UIKeyboardBasedTextSelectionInteraction          ObjC    UIKitCore
+       1        176     176.0   _UIStatesFeedbackGenerator                        ObjC    UIKitCore
+       1        176     176.0   malloc in TTypesetterAttrString::Initialize(__CFAttributedString const*)  C++     CoreText
+       1        176     176.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<FieldInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<FieldInfo const*, Il2CppClass*>> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<FieldInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<FieldInfo const*, Il2CppClass*>> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<FieldInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<FieldInfo const*, Il2CppClass*>> const, unsigned long>>> const&)  C++     UnityFramework
+       1        160     160.0   MTLPipelineDataCache                              C++     Metal
+       1        160     160.0   NSStringDrawingContext                            ObjC    UIFoundation
+       1        160     160.0   NSXPCConnection                                   ObjC    Foundation
+       1        160     160.0   UIInputViewSet                                    ObjC    UIKitCore
+       1        160     160.0   _NSThreadData                                     ObjC    Foundation
+       1        160     160.0   _UITextMenuLinkInteraction                        ObjC    UIKitCore
+       1        160     160.0   malloc in as::client::XPCConnection::Create(std::shared_ptr<std::recursive_mutex> const&)  C++     AudioSession
+       1        160     160.0   malloc in caulk::alloc::global_page_cache::instance()  C++     caulk
+       1        160     160.0   malloc in caulk::alloc::make_audio_buffer_resource()  C++     caulk
+       1        160     160.0   std::__function::__func<OpaqueObjectMgr::OpaqueObjectMgr()::$_0, unsigned int (unsigned int)>  C++     libAudioToolboxUtility.dylib
+       1        160     160.0   wireless_diagnostics::google::protobuf::DescriptorProto  C++     libprotobuf.dylib
+       1        144     144.0   RBSConnection                                     ObjC    RunningBoardServices
+       1        144     144.0   UIGestureEnvironment                              ObjC    UIKitCore
+       1        144     144.0   UIPressesEvent                                    ObjC    UIKitCore
+       1        144     144.0   UIWheelEvent                                      ObjC    UIKitCore
+       1        144     144.0   _UIApplicationInfoParser                          ObjC    UIKitCore
+       1        144     144.0   _UIEditMenuBridgedContextMenuInteraction          ObjC    UIKitCore
+       1        144     144.0   acv2::PCMConverter2                               C++     AudioToolboxCore
+       1        144     144.0   calloc in CGBitmapContextInfoCreate               C       CoreGraphics
+       1        144     144.0   malloc in CADeprecated::TSingleton<avfaudio::SessionMap>::instance()  C++     AudioSession
+       1        144     144.0   malloc in CGGStateClipReset                       C       CoreGraphics
+       1        128     128.0   ATAudioSessionClientImpl                          ObjC    AudioToolbox
+       1        128     128.0   CGColorTransformCache                             CFType  CoreGraphics
+       1        128     128.0   FBSScene                                          ObjC    FrontBoardServices
+       1        128     128.0   FBSWorkspaceScenesClient                          ObjC    FrontBoardServices
+       1        128     128.0   NSCoreTypesetter                                  ObjC    UIFoundation
+       1        128     128.0   NSParagraphStyleExtraData                         ObjC    UIFoundation
+       1        128     128.0   UIContextMenuInteraction                          ObjC    UIKitCore
+       1        128     128.0   UIPencilEvent                                     ObjC    UIKitCore
+       1        128     128.0   UIRemoteControlEvent                              ObjC    UIKitCore
+       1        128     128.0   UITextIndirectEditableInteraction                 ObjC    UIKitCore
+       1        128     128.0   _UIAssetManager                                   ObjC    UIKitCore
+       1        128     128.0   _UIAutoScrollAssistant                            ObjC    UIKitCore
+       1        128     128.0   calloc in _CFLocaleCopyCurrentGuts                C       CoreFoundation
+       1        128     128.0   realloc in __setenv_locked                        C       libsystem_c.dylib
+       1        128     128.0   realloc in _owned_ptr_add                         C       libsystem_c.dylib
+       1        128     128.0   realloc in objc::SafeRanges::add(unsigned long, unsigned long)  C++     libobjc.A.dylib
+       1        128     128.0   std::__shared_ptr_emplace<AURemoteIO::IOThread>   C++     libEmbeddedSystemAUs.dylib
+       1        112     112.0   BSServiceManager                                  ObjC    BoardServices
+       1        112     112.0   CUIRenditionKey                                   ObjC    CoreUI
+       1        112     112.0   NSISLinearExpression                              ObjC    CoreAutoLayout
+       1        112     112.0   NSTextParagraph                                   ObjC    UIFoundation
+       1        112     112.0   UIEditMenuInteraction                             ObjC    UIKitCore
+       1        112     112.0   UIEvent                                           ObjC    UIKitCore
+       1        112     112.0   UITextIndirectKeyboardInteraction                 ObjC    UIKitCore
+       1        112     112.0   UITextInteraction                                 ObjC    UIKitCore
+       1        112     112.0   UnityAppController                                ObjC    UnityFramework
+       1        112     112.0   _UIEventDeferringManager                          ObjC    UIKitCore
+       1        112     112.0   _UIFocusSystemSceneComponent                      ObjC    UIKitCore
+       1        112     112.0   calloc in color_space_state_create_device_cmyk    C       CoreGraphics
+       1        112     112.0   calloc in color_space_state_create_device_gray    C       CoreGraphics
+       1        112     112.0   calloc in color_space_state_create_device_rgb     C       CoreGraphics
+       1        112     112.0   malloc in UnityDataBundleDir                      C       UnityFramework
+       1        112     112.0   malloc in _CFProcessPath                          C       CoreFoundation
+       1        112     112.0   malloc in __text_state_create_root_block_invoke   C       CoreGraphics
+       1        112     112.0   malloc in maybe_copy_text_state                   C       CoreGraphics
+       1        112     112.0   malloc in ripc_GetRenderingState                  C       CoreGraphics
+       1        112     112.0   wireless_diagnostics::google::protobuf::EncodedDescriptorDatabase  C++     libprotobuf.dylib
+       1        112     112.0   wireless_diagnostics::google::protobuf::FileOptions  C++     libprotobuf.dylib
+       1         96      96.0   BKSAccelerometer                                  ObjC    BackBoardServices
+       1         96      96.0   BSXPCServiceConnectionProxy<BKSHIDEventObserverServerInterface>  ObjC    BoardServices
+       1         96      96.0   BSXPCServiceConnectionProxy<FBSWorkspaceServiceClientInterface>  ObjC    BoardServices
+       1         96      96.0   CADeprecated::CAMutex                             C++     libAudioToolboxUtility.dylib
+       1         96      96.0   CUIStructuredThemeStore                           ObjC    CoreUI
+       1         96      96.0   DisplayConnection                                 ObjC    UnityFramework
+       1         96      96.0   MTLCompiler                                       ObjC    Metal
+       1         96      96.0   NSKeyValueMethodSetter                            ObjC    Foundation
+       1         96      96.0   NSKeyValueShareableObservationInfoKey             ObjC    Foundation
+       1         96      96.0   NSTextSelectionNavigation                         ObjC    UIFoundation
+       1         96      96.0   RBSProcessHandle                                  ObjC    RunningBoardServices
+       1         96      96.0   SharedAudioBuffer                                 C++     libEmbeddedSystemAUs.dylib
+       1         96      96.0   _CFXPreferences                                   ObjC    CoreFoundation
+       1         96      96.0   _LSDefaults                                       ObjC    CoreServices
+       1         96      96.0   _UISceneEventRegistry                             ObjC    UIKitCore
+       1         96      96.0   _UIStatesFeedbackGeneratorPreviewConfiguration    ObjC    UIKitCore
+       1         96      96.0   _UISystemAppearanceManager                        ObjC    UIKitCore
+       1         96      96.0   calloc in CGFontDBCreate                          C       CoreGraphics
+       1         96      96.0   calloc in map_images_nolock                       C       libobjc.A.dylib
+       1         96      96.0   malloc in AudioConverterAPI::createInstance(int)  C++     AudioToolboxCore
+       1         96      96.0   malloc in CASmartPreferences::_RegisterFirstHandler(__CFString const*, __CFString const*, std::function<bool (void const*)>)  C++     libAudioToolboxUtility.dylib
+       1         96      96.0   malloc in CGRenderingStateCreate                  C       CoreGraphics
+       1         96      96.0   malloc in UnityDocumentsDir                       C       UnityFramework
+       1         96      96.0   malloc in VectorMap<AGX::EndOfTileProgramKey, AGX::Program<AGX::G10::EndOfTileProgramVariant, AGX::EndOfTileProgramKey, AGX::G10::IndirectArgumentLayout, AGXA11FamilyIndirectArgumentBufferLayout>::VariantEntry, 4u>::operator[](AGX::EndOfTileProgramKey const&)  C++     AGXMetalA11
+       1         96      96.0   malloc in std::vector<Renderer::SDrawCommand>::reserve(unsigned long)  C++     libMTLHud.dylib
+       1         96      96.0   malloc in std::vector<TFileFragmentCachable>::__emplace_back_slow_path<TFileFragmentReference*&, timespec&>(TFileFragmentReference*&, timespec&)  C++     libFontParser.dylib
+       1         96      96.0   std::__shared_ptr_emplace<std::recursive_mutex>   C++     AudioSession
+       1         96      96.0   wireless_diagnostics::google::protobuf::(anonymous namespace)::GeneratedMessageFactory  C++     libprotobuf.dylib
+       1         96      96.0   wireless_diagnostics::google::protobuf::FieldOptions  C++     libprotobuf.dylib
+       1         96      96.0   wireless_diagnostics::google::protobuf::SourceCodeInfo_Location  C++     libprotobuf.dylib
+       1         96      96.0   wireless_diagnostics::google::protobuf::UninterpretedOption  C++     libprotobuf.dylib
+       1         80      80.0   AGXA11Device._counterState (malloc)               C       AGXMetalA11
+       1         80      80.0   ATAudioSessionClientImpl._newNotificationCenterObservers (struct)  C       AudioToolbox
+       1         80      80.0   AccessibilitySupportOverrides                     ObjC    libAccessibility.dylib
+       1         80      80.0   BKSHIDEventDeliveryPolicyObserver                 ObjC    BackBoardServices
+       1         80      80.0   BKSMutableHIDEventDeferringResolution             ObjC    BackBoardServices
+       1         80      80.0   CUICatalog                                        ObjC    CoreUI
+       1         80      80.0   CUIRuntimeStatistics                              ObjC    CoreUI
+       1         80      80.0   CUIStyleEffectConfiguration                       ObjC    CoreUI
+       1         80      80.0   NSHashTable                                       ObjC    Foundation
+       1         80      80.0   RBSEmbeddedAppWithPersonaProcessIdentity          ObjC    RunningBoardServices
+       1         80      80.0   TIPreferencesControllerClient                     ObjC    TextInput
+       1         80      80.0   UIDropInteraction                                 ObjC    UIKitCore
+       1         80      80.0   _NSBPlistMappedData                               ObjC    Foundation
+       1         80      80.0   _UIBarSettings                                    ObjC    UIKitCore
+       1         80      80.0   _UIBarSettingsDomain                              ObjC    UIKitCore
+       1         80      80.0   _UIEventDeferringDescriptor                       ObjC    UIKitCore
+       1         80      80.0   _UIEventDeferringOwnershipToken                   ObjC    UIKitCore
+       1         80      80.0   _UITextAttributeDefaultCategories                 ObjC    UIKitCore
+       1         80      80.0   acv2::ConverterRegistry                           C++     AudioToolboxCore
+       1         80      80.0   ausdk::AUElement                                  C++     libEmbeddedSystemAUs.dylib
+       1         80      80.0   ausdk::AUMutex                                    C++     libEmbeddedSystemAUs.dylib
+       1         80      80.0   calloc in CGGStateReset                           C       CoreGraphics
+       1         80      80.0   calloc in __si_module_static_file_block_invoke    C       libsystem_info.dylib
+       1         80      80.0   malloc in caulk::concurrent::guarded_lookup_hash_table<unsigned int, BaseOpaqueObject*, (caulk::concurrent::guarded_lookup_hash_table_options)0>::rehash(unsigned int)  C++     libAudioToolboxUtility.dylib
+       1         80      80.0   malloc in std::allocate_shared[abi:v15006]<AURemoteIO::IOThread, AURemoteIO&, caulk::thread::attributes const&, caulk::mach::os_workgroup_managed&, void>(std::allocator<AURemoteIO::IOThread> const&, AURemoteIO&, caulk::thread::attributes const&, caulk::mach::os_workgroup_managed&)  C++     libEmbeddedSystemAUs.dylib
+       1         80      80.0   malloc in std::vector<std::pair<unsigned int, NSString* __strong>>::vector(std::vector<std::pair<unsigned int, NSString* __strong>> const&)  C++     AudioSession
+       1         80      80.0   wireless_diagnostics::google::protobuf::EnumOptions  C++     libprotobuf.dylib
+       1         80      80.0   wireless_diagnostics::google::protobuf::EnumValueOptions  C++     libprotobuf.dylib
+       1         80      80.0   wireless_diagnostics::google::protobuf::FieldDescriptorProto  C++     libprotobuf.dylib
+       1         80      80.0   wireless_diagnostics::google::protobuf::MessageOptions  C++     libprotobuf.dylib
+       1         80      80.0   wireless_diagnostics::google::protobuf::MethodOptions  C++     libprotobuf.dylib
+       1         80      80.0   wireless_diagnostics::google::protobuf::ServiceOptions  C++     libprotobuf.dylib
+       1         64      64.0   AGXA11Device._libraryBuilder (malloc)             C       AGXMetalA11
+       1         64      64.0   FBSSerialQueue                                    ObjC    FrontBoardServices
+       1         64      64.0   FBSWorkspace                                      ObjC    FrontBoardServices
+       1         64      64.0   GCKeyboardAndMouseManager                         ObjC    GameController
+       1         64      64.0   MTLLoader                                         ObjC    Metal
+       1         64      64.0   MTLLoader._global (malloc)                        C       Metal
+       1         64      64.0   OS_os_workgroup                                   ObjC    libdispatch.dylib
+       1         64      64.0   OS_xpc_pipe                                       ObjC    libxpc.dylib
+       1         64      64.0   RBSProcessBundle                                  ObjC    RunningBoardServices
+       1         64      64.0   UIApplicationSceneClientSettings                  ObjC    UIKitCore
+       1         64      64.0   UISMutableApplicationInitializationContext        ObjC    UIKitServices
+       1         64      64.0   UISceneConfiguration                              ObjC    UIKitCore
+       1         64      64.0   UISceneSession                                    ObjC    UIKitCore
+       1         64      64.0   UIStatusBarManager                                ObjC    UIKitCore
+       1         64      64.0   UITextRefinementTouchBehavior                     ObjC    UIKitCore
+       1         64      64.0   UITextSelection                                   ObjC    UIKitCore
+       1         64      64.0   _NSMainThread                                     ObjC    Foundation
+       1         64      64.0   _UIBoundingPathBitmap                             ObjC    UIKitCore
+       1         64      64.0   _UICanvasUserActivityManager                      ObjC    UIKitCore
+       1         64      64.0   _UIContextBinder                                  ObjC    UIKitCore
+       1         64      64.0   _UIPressClickInteractionDriver                    ObjC    UIKitCore
+       1         64      64.0   _UISecondaryClickClickInteractionDriver           ObjC    UIKitCore
+       1         64      64.0   _UITextFieldPaddedMetricsProvider                 ObjC    UIKitCore
+       1         64      64.0   __NSBundleTables                                  ObjC    Foundation
+       1         64      64.0   acv2::Resampler2Wrapper                           C++     AudioToolboxCore
+       1         64      64.0   calloc in _dispatch_timer_heap_grow               C       libdispatch.dylib
+       1         64      64.0   calloc in cg_font_library_link_symbol             C       CoreGraphics
+       1         64      64.0   malloc in -[_MTLDevice initGPUFamilySupport]      C       Metal
+       1         64      64.0   malloc in VectorMap<AGX::BackgroundObjectProgramKey, AGX::Program<AGX::G10::BackgroundObjectProgramVariant, AGX::BackgroundObjectProgramKey, AGX::G10::IndirectArgumentLayout, AGXA11FamilyIndirectArgumentBufferLayout>::VariantEntry, 4u>::operator[](AGX::BackgroundObjectProgramKey const&)  C++     AGXMetalA11
+       1         64      64.0   malloc in __InitializeURLAllowedCharacterSets_block_invoke  C       CoreFoundation
+       1         64      64.0   malloc in __stroke_state_create_root_block_invoke  C       CoreGraphics
+       1         64      64.0   malloc in auoop::gWorkgroupManager()              C++     AudioToolboxCore
+       1         64      64.0   malloc in ausdk::AUIOElement::SetAudioChannelLayout(AudioChannelLayout const&)  C++     libEmbeddedSystemAUs.dylib
+       1         64      64.0   malloc in caulk::alloc::consolidating_free_map<caulk::alloc::page_allocator, 10485760ul>::add_freemap_node(caulk::alloc::consolidating_free_map<caulk::alloc::page_allocator, 10485760ul>::NodePrefix*)  C++     caulk
+       1         64      64.0   malloc in gmtime                                  C       libsystem_c.dylib
+       1         64      64.0   malloc in localtime                               C       libsystem_c.dylib
+       1         64      64.0   malloc in std::basic_string<char>::basic_string[abi:v15006]<std::nullptr_t>(char const*)  C++     Metal
+       1         64      64.0   malloc in std::map<AVAudioSessionNotificationType, std::shared_ptr<AVAudioSessionNotificationState>>::insert_or_assign[abi:v15006]<std::shared_ptr<AVAudioSessionNotificationState>&>(AVAudioSessionNotificationType const&, std::shared_ptr<AVAudioSessionNotificationState>&)  C++     AudioSession
+       1         64      64.0   malloc in std::vector<IPCAUSharedMemoryBase::Element>::__append(unsigned long)  C++     libEmbeddedSystemAUs.dylib
+       1         64      64.0   std::__shared_ptr_emplace<AVAudioSessionNotificationState>  C++     AudioSession
+       1         64      64.0   std::__shared_ptr_emplace<FrameworkConfiguration>  C++     CoreAnalytics
+       1         64      64.0   std::__shared_ptr_emplace<caulk::synchronized<ATAudioSessionClientManager, caulk::mach::unfair_lock, caulk::empty_atomic_interface<ATAudioSessionClientManager>>>  C++     AudioToolbox
+       1         64      64.0   wireless_diagnostics::google::protobuf::EnumDescriptorProto  C++     libprotobuf.dylib
+       1         64      64.0   wireless_diagnostics::google::protobuf::MethodDescriptorProto  C++     libprotobuf.dylib
+       1         64      64.0   wireless_diagnostics::google::protobuf::ServiceDescriptorProto  C++     libprotobuf.dylib
+       1         48      48.0   AGXA11Device._commandBufferStoragePool (struct IOGPUMetalCommandBufferStoragePool)  C       AGXMetalA11
+       1         48      48.0   BKSHIDEventObserver                               ObjC    BackBoardServices
+       1         48      48.0   BLSBacklightFBSSceneEnvironment                   ObjC    BacklightServices
+       1         48      48.0   BSCornerRadiusConfiguration                       ObjC    BaseBoard
+       1         48      48.0   CGColorTransformBase                              CFType  CoreGraphics
+       1         48      48.0   CKContextContentProviderUIScene                   ObjC    ContextKitExtraction
+       1         48      48.0   FBSSceneClientIdentity                            ObjC    FrontBoardServices
+       1         48      48.0   IOSurfaceSharedEventListener._notificationPort (struct IONotificationPort)  C       IOSurface
+       1         48      48.0   NSArray                                           ObjC    CoreFoundation
+       1         48      48.0   NSArray (Storage)                                 C       CoreFoundation
+       1         48      48.0   NSAutoreleasePool                                 ObjC    Foundation
+       1         48      48.0   NSConcreteMutableData                             ObjC    Foundation
+       1         48      48.0   NSKVONotifying_CAMetalLayer                       ObjC    QuartzCore
+       1         48      48.0   NSKVONotifying_NSUserDefaults                     ObjC    CoreFoundation
+       1         48      48.0   NSKeyValueShareableObservanceKey                  ObjC    Foundation
+       1         48      48.0   NSProcessInfo                                     ObjC    Foundation
+       1         48      48.0   NSShadow                                          ObjC    UIFoundation
+       1         48      48.0   NSUserDefaults                                    ObjC    CoreFoundation
+       1         48      48.0   RBSService                                        ObjC    RunningBoardServices
+       1         48      48.0   TFileFragmentCache                                C++     libFontParser.dylib
+       1         48      48.0   UIControlTargetAction                             ObjC    UIKitCore
+       1         48      48.0   UIDevice                                          ObjC    UIKitCore
+       1         48      48.0   UIEventDispatcher                                 ObjC    UIKitCore
+       1         48      48.0   UISApplicationStateClient                         ObjC    UIKitServices
+       1         48      48.0   UISDisplaySingleRectShape                         ObjC    UIKitServices
+       1         48      48.0   UIWindowSceneGeometry                             ObjC    UIKitCore
+       1         48      48.0   UMUserManager                                     ObjC    UserManagement
+       1         48      48.0   _GCAppServerConnection                            ObjC    GameController
+       1         48      48.0   _UIComplexBoundingPath                            ObjC    UIKitCore
+       1         48      48.0   _UIContentSizeCategoryPreferenceSystem            ObjC    UIKitCore
+       1         48      48.0   _UIEventDeferringRecord                           ObjC    UIKitCore
+       1         48      48.0   _UIFontNameCacheKey                               ObjC    UIFoundation
+       1         48      48.0   _UIFontTextStyleCacheKey                          ObjC    UIFoundation
+       1         48      48.0   _UIKeyWindowSceneStack                            ObjC    UIKitCore
+       1         48      48.0   _UITabBarSettings                                 ObjC    UIKitCore
+       1         48      48.0   _UITextStorageDraggableGeometry                   ObjC    UIKitCore
+       1         48      48.0   calloc in CGFontCacheCreate                       C       CoreGraphics
+       1         48      48.0   calloc in IONotificationPortCreate                C       IOKit
+       1         48      48.0   malloc in AudioComponentMgr_RegistrarService::mergeServerRegistrations(NSData*, bool, NSData*, NSArray*)  C++     AudioToolboxCore
+       1         48      48.0   malloc in GetEndpointValueConverter()             C       AudioSession
+       1         48      48.0   malloc in GetKaiser(unsigned int, double)         C       libAudioToolboxUtility.dylib
+       1         48      48.0   malloc in GetMissedRequests()                     C       CoreText
+       1         48      48.0   malloc in SincKernelFactory::ReferenceSincKernel(int, int, double, double)  C++     libAudioToolboxUtility.dylib
+       1         48      48.0   malloc in __device_state_create_root_block_invoke  C       CoreGraphics
+       1         48      48.0   malloc in avfaudio::SessionMap::AddSession(AVAudioSession*, unsigned int)  C++     AudioSession
+       1         48      48.0   malloc in caulk::alloc::details::caching_page_allocator_base::caching_page_allocator_base(unsigned long)  C++     caulk
+       1         48      48.0   malloc in invocation function for block in _MTLGetLibrariesCache(_MTLDevice*)  C       Metal
+       1         48      48.0   malloc in std::basic_string<char>::__init_copy_ctor_external(char const*, unsigned long)  C++     AudioToolbox
+       1         48      48.0   malloc in std::basic_string<char>::push_back(char)  C++     libc++.1.dylib
+       1         48      48.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppAssembly const*> const, Il2CppMonoAssemblyName const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppAssembly const*> const, Il2CppMonoAssemblyName const*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppAssembly const*> const, Il2CppMonoAssemblyName const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppAssembly const*> const, Il2CppMonoAssemblyName const*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppAssembly const*> const, Il2CppMonoAssemblyName const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppAssembly const*> const, Il2CppMonoAssemblyName const*>>> const&)  C++     UnityFramework
+       1         48      48.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppAssembly const*, Il2CppClass*>> const, unsigned long>>> const&)  C++     UnityFramework
+       1         48      48.0   malloc in ucptrie_openFromBinary                  C       libicucore.A.dylib
+       1         48      48.0   malloc in wireless_diagnostics::google::protobuf::(anonymous namespace)::InitGeneratedPool()  C++     libprotobuf.dylib
+       1         48      48.0   std::__function::__func<void CASmartPreferences::AddHandler<long long>(__CFString const*, __CFString const*, long long (*)(void const*, bool&), std::function<void (long long)>)::'lambda'(void const*), bool (void const*)>  C++     AudioToolboxCore
+       1         48      48.0   std::__function::__func<void CASmartPreferences::AddHandler<long long>(__CFString const*, __CFString const*, long long (*)(void const*, bool&), std::function<void (long long)>)::'lambda'(void const*), bool (void const*)>  C++     libEmbeddedSystemAUs.dylib
+       1         48      48.0   std::__shared_ptr_emplace<NewNotificationCenterObserver>  C++     AudioToolbox
+       1         48      48.0   wireless_diagnostics::google::protobuf::EnumValueDescriptorProto  C++     libprotobuf.dylib
+       1         48      48.0   wireless_diagnostics::google::protobuf::FileDescriptorSet  C++     libprotobuf.dylib
+       1         48      48.0   wireless_diagnostics::google::protobuf::SourceCodeInfo  C++     libprotobuf.dylib
+       1         48      48.0   wireless_diagnostics::google::protobuf::UninterpretedOption_NamePart  C++     libprotobuf.dylib
+       1         32      32.0   AGXA11Device._supportedGPUFamilies (malloc)       C       AGXMetalA11
+       1         32      32.0   ATAudioSessionClientImpl._propertyListeners (unique_ptr<AudioSessionPropertyListeners>)  C++     AudioToolbox
+       1         32      32.0   BKSHIDEventDeferringPredicate                     ObjC    BackBoardServices
+       1         32      32.0   BKSHIDEventDeferringRule                          ObjC    BackBoardServices
+       1         32      32.0   BKSHIDEventDeferringTarget                        ObjC    BackBoardServices
+       1         32      32.0   BKSHIDEventDisplay                                ObjC    BackBoardServices
+       1         32      32.0   BLSBacklightFBSSceneEnvironmentDiffAction         ObjC    BacklightServices
+       1         32      32.0   BLSBacklightSceneSettingsDiffInspector            ObjC    BacklightServices
+       1         32      32.0   BSCanonicalOrientationMapResolver                 ObjC    BaseBoard
+       1         32      32.0   BSMachServiceAliases                              ObjC    BaseBoard
+       1         32      32.0   BSServicesConfiguration                           ObjC    BoardServices
+       1         32      32.0   CKContextContentProviderManager                   ObjC    ContextKitExtraction
+       1         32      32.0   CMMotionManagerInternal.fAccelerometerDispatcher (struct Dispatcher)  C       CoreMotion
+       1         32      32.0   CUICommonAssetStorage._keyfmt (struct _renditionkeyfmt)  C       CoreUI
+       1         32      32.0   DisplayManager                                    ObjC    UnityFramework
+       1         32      32.0   FBSCAContextSceneLayer                            ObjC    FrontBoardServices
+       1         32      32.0   FBSSceneDefinition                                ObjC    FrontBoardServices
+       1         32      32.0   FBSSceneIdentity                                  ObjC    FrontBoardServices
+       1         32      32.0   IOGPUMemoryInfo                                   ObjC    IOGPU
+       1         32      32.0   IOSurfaceSharedEventListener                      ObjC    IOSurface
+       1         32      32.0   MTLCaptureManager                                 ObjC    Metal
+       1         32      32.0   NSConcreteData                                    ObjC    Foundation
+       1         32      32.0   NSData                                            ObjC    Foundation
+       1         32      32.0   NSFileManager                                     ObjC    Foundation
+       1         32      32.0   NSHashTable (Object Storage)                      C       Foundation
+       1         32      32.0   OutputCoreAudioObjCData                           ObjC    UnityFramework
+       1         32      32.0   ParserBlendDictionary                             C++     libFontParser.dylib
+       1         32      32.0   ParserPrivateBlendDictionary                      C++     libFontParser.dylib
+       1         32      32.0   RBSProcessIdentifier                              ObjC    RunningBoardServices
+       1         32      32.0   RBSProcessInstance                                ObjC    RunningBoardServices
+       1         32      32.0   RBSWorkloop                                       ObjC    RunningBoardServices
+       1         32      32.0   TParserPrivateDictionary                          C++     libFontParser.dylib
+       1         32      32.0   TType1FontType2CIDCharStringHandler               C++     libFontParser.dylib
+       1         32      32.0   UIAlertControllerStackManager                     ObjC    UIKitCore
+       1         32      32.0   UIGestureGraph                                    ObjC    UIKitCore
+       1         32      32.0   UIKeyboardVisualModeManager                       ObjC    UIKitCore
+       1         32      32.0   UIPlaceholderColor                                ObjC    UIKitCore
+       1         32      32.0   UISApplicationState                               ObjC    UIKitServices
+       1         32      32.0   UISceneActivationConditions                       ObjC    UIKitCore
+       1         32      32.0   UIScreenMode                                      ObjC    UIKitCore
+       1         32      32.0   UITextEffectsHostingInfo                          ObjC    UIKitCore
+       1         32      32.0   UITextPasteController                             ObjC    UIKitCore
+       1         32      32.0   UnityScene                                        ObjC    UnityFramework
+       1         32      32.0   _CFXPreferencesHandle                             ObjC    CoreFoundation
+       1         32      32.0   _CUISubrangeData                                  ObjC    CoreUI
+       1         32      32.0   _GCHIDEventUIKitClient                            ObjC    GameController
+       1         32      32.0   _LSDServiceDomain                                 ObjC    CoreServices
+       1         32      32.0   _LayerHUDPropertiesListener                       ObjC    libMTLHud.dylib
+       1         32      32.0   _MTLPipelineCache                                 ObjC    Metal
+       1         32      32.0   _RBSExpirationWarningClient                       ObjC    RunningBoardServices
+       1         32      32.0   _UIAfterCACommitQueue                             ObjC    UIKitCore
+       1         32      32.0   _UIApplicationConfigurationLoader                 ObjC    UIKitCore
+       1         32      32.0   _UIBacklightEnvironment                           ObjC    UIKitCore
+       1         32      32.0   _UIBannerManager                                  ObjC    UIKitCore
+       1         32      32.0   _UIDeviceInitialDeviceConfigurationLoader         ObjC    UIKitCore
+       1         32      32.0   _UIEventDeferringBehavior_Default                 ObjC    UIKitCore
+       1         32      32.0   _UIFBSSceneSubstrate                              ObjC    UIKitCore
+       1         32      32.0   _UIFullFontSize                                   ObjC    UIKitCore
+       1         32      32.0   _UIHIDEventOrderedDescriptorSet                   ObjC    UIKitCore
+       1         32      32.0   _UIKeyWindowSceneObserver                         ObjC    UIKitCore
+       1         32      32.0   _UIPresentationControllerDefaultVisualStyleProvider  ObjC    UIKitCore
+       1         32      32.0   _UIRemoteKeyboardsEventObserver                   ObjC    UIKitCore
+       1         32      32.0   _UISceneEventResponder                            ObjC    UIKitCore
+       1         32      32.0   _UISceneLifecycleMultiplexer                      ObjC    UIKitCore
+       1         32      32.0   _UIScreenComplexBoundingPathUtilities             ObjC    UIKitCore
+       1         32      32.0   _UIScreenInitialDisplayConfigurationLoader        ObjC    UIKitCore
+       1         32      32.0   _UISheetPresentationControllerAppearance          ObjC    UIKitCore
+       1         32      32.0   _UITextAttributeDictionaryImplI                   ObjC    UIKitCore
+       1         32      32.0   _UITextFieldSystemBackgroundProvider              ObjC    UIKitCore
+       1         32      32.0   _UITextInteractionAssistantGestureState           ObjC    UIKitCore
+       1         32      32.0   _UITextLoupeResponderProxy                        ObjC    UIKitCore
+       1         32      32.0   _UITextViewRestorableScrollPosition               ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneCoordinateSpace                     ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneFBSSceneLifecycleMonitor            ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneStackRecord                         ObjC    UIKitCore
+       1         32      32.0   calloc in -[NSCFTimer initWithFireDate:interval:target:selector:userInfo:repeats:]  C       Foundation
+       1         32      32.0   calloc in CAImageQueueCreate_                     C       QuartzCore
+       1         32      32.0   calloc in edr_state_for_display(unsigned int)     C       QuartzCore
+       1         32      32.0   malloc in AudioSessionPropertyListeners::AddPropertyListenerImp(unsigned int, void (*)(void*, unsigned int, unsigned int, void const*), void*)  C++     AudioToolbox
+       1         32      32.0   malloc in BKCreateMIGServerSourceWithContext      C       BackBoardServices
+       1         32      32.0   malloc in CFBasicHashCreateCopy                   C       CoreFoundation
+       1         32      32.0   malloc in GetIdentifierCString                    C       GraphicsServices
+       1         32      32.0   malloc in _NSNewValue                             C       Foundation
+       1         32      32.0   malloc in _os_trace_init_slow                     C       libsystem_trace.dylib
+       1         32      32.0   malloc in auoop::WorkgroupManager_Base::State::addWorkgroup(unsigned int, OS_os_workgroup*)  C++     AudioToolboxCore
+       1         32      32.0   malloc in imp_implementationWithBlock             C       libobjc.A.dylib
+       1         32      32.0   malloc in invocation function for block in AGX::agxaSignpostInitialize()  C++     AGXMetalA11
+       1         32      32.0   malloc in notify_monitor_file                     C       libsystem_notify.dylib
+       1         32      32.0   malloc in objc_class::demangledName(bool)         C++     libobjc.A.dylib
+       1         32      32.0   malloc in std::basic_string<char>::basic_string(std::basic_string<char> const&)  C++     libc++.1.dylib
+       1         32      32.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<FieldInfo*> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<FieldInfo*> const, int>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<FieldInfo*> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<FieldInfo*> const, int>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<FieldInfo*> const, int>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<FieldInfo*> const, int>>> const&)  C++     UnityFramework
+       1         32      32.0   malloc in u_setDataDirectory                      C       libicucore.A.dylib
+       1         32      32.0   malloc in uprv_getDefaultLocaleID                 C       libicucore.A.dylib
+       1         32      32.0   malloc in wireless_diagnostics::google::protobuf::internal::OnShutdown(void (*)())  C++     libprotobuf-lite.dylib
+       1         32      32.0   std::__shared_ptr_emplace<CADeprecated::XMachReceivePort>  C++     libEmbeddedSystemAUs.dylib
+       1         32      32.0   std::__shared_ptr_pointer<MTLCompilerCache*, std::shared_ptr<MTLCompilerCache>::__shared_ptr_default_delete<MTLCompilerCache, MTLCompilerCache>>  C++     Metal
+       1         32      32.0   std::__shared_ptr_pointer<as::client::XPCConnection*, std::shared_ptr<as::client::XPCConnection>::__shared_ptr_default_delete<as::client::XPCConnection, as::client::XPCConnection>>  C++     AudioSession
+       1         32      32.0   wireless_diagnostics::google::protobuf::DescriptorProto_ExtensionRange  C++     libprotobuf.dylib
+       1         16      16.0   (anonymous namespace)::CustomBufferAllocator      C++     libEmbeddedSystemAUs.dylib
+       1         16      16.0   AGXA11Device._pipelineLibraryBuilder (struct MTLPipelineLibraryBuilder)  C       AGXMetalA11
+       1         16      16.0   ATAudioSessionPropertyManager                     ObjC    AudioToolbox
+       1         16      16.0   AVAudioSessionCallbackDispatcher                  ObjC    AudioSession
+       1         16      16.0   AudioComponentRegistrarClient                     ObjC    AudioToolboxCore
+       1         16      16.0   BKSHIDEventDeferringEnvironment                   ObjC    BackBoardServices
+       1         16      16.0   BKSHIDEventDeliveryMIGService                     ObjC    BackBoardServices
+       1         16      16.0   BLSBacklightFBSSceneEnvironmentActionHandler      ObjC    BacklightServices
+       1         16      16.0   BLSBacklightSceneEnvironmentUpdater               ObjC    BacklightServices
+       1         16      16.0   BSPlatform                                        ObjC    BaseBoard
+       1         16      16.0   CAContext                                         ObjC    QuartzCore
+       1         16      16.0   CASuspendNotification                             ObjC    QuartzCore
+       1         16      16.0   FontServicesDaemonManager                         ObjC    FontServices
+       1         16      16.0   NSArray.cow (struct __cow_state_t)                C       CoreFoundation
+       1         16      16.0   NSCFTimer                                         ObjC    Foundation
+       1         16      16.0   NSKVONotifying_AVAudioSession                     ObjC    AudioSession
+       1         16      16.0   NSOrderedSet                                      ObjC    CoreFoundation
+       1         16      16.0   OutputCoreAudioObjC                               ObjC    UnityFramework
+       1         16      16.0   TIActionWhenIdle                                  ObjC    TextInput
+       1         16      16.0   UIApplicationSceneClientAgent                     ObjC    UIKitCore
+       1         16      16.0   UIApplicationSceneSpecification                   ObjC    UIKitCore
+       1         16      16.0   UIFocusRingManager                                ObjC    UIKitCore
+       1         16      16.0   UIKeyboardPreferencesController                   ObjC    UIKitCore
+       1         16      16.0   UISDeviceContext                                  ObjC    UIKitServices
+       1         16      16.0   UITextFormattingCoordinator                       ObjC    UIKitCore
+       1         16      16.0   UnityFramework                                    ObjC    UnityFramework
+       1         16      16.0   UnityViewControllerNotificationsDefaultSender     ObjC    UnityFramework
+       1         16      16.0   _GCObservation                                    ObjC    GameController
+       1         16      16.0   _NSXPCAllowListHolder                             ObjC    Foundation
+       1         16      16.0   _UIAutoScrollerItemBehavior                       ObjC    UIKitCore
+       1         16      16.0   _UIBacklightUISceneEnvironmentActionHandler       ObjC    UIKitCore
+       1         16      16.0   _UIBacklightUISceneEnvironmentDiffAction          ObjC    UIKitCore
+       1         16      16.0   _UIBarBackgroundPrototypingHelper                 ObjC    UIKitCore
+       1         16      16.0   _UIDefaultVisualStyleProviderRegistry             ObjC    UIKitCore
+       1         16      16.0   _UIDragInteractionDefaultDriverProvider_iOS       ObjC    UIKitCore
+       1         16      16.0   _UIDragSourceLiftEffect                           ObjC    UIKitCore
+       1         16      16.0   _UIEventDeferringEnvironmentsContainer            ObjC    UIKitCore
+       1         16      16.0   _UIFontLayoutMetrics                              ObjC    UIKitCore
+       1         16      16.0   _UIObjectReferenceCounter                         ObjC    UIKitCore
+       1         16      16.0   _UIOpenURLApplicationBSActionHandler              ObjC    UIKitCore
+       1         16      16.0   _UIPresentationControllerNullVisualStyleProvider  ObjC    UIKitCore
+       1         16      16.0   _UIPresentationControllerVisualStyle              ObjC    UIKitCore
+       1         16      16.0   _UISceneApplicationActionsHandler                 ObjC    UIKitCore
+       1         16      16.0   _UISceneCloudKitShareMetadataBSActionHandler      ObjC    UIKitCore
+       1         16      16.0   _UISceneOpenURLBSActionsHandler                   ObjC    UIKitCore
+       1         16      16.0   _UISceneShortcutItemBSActionsHandler              ObjC    UIKitCore
+       1         16      16.0   _UISceneSnapshotBSActionsHandler                  ObjC    UIKitCore
+       1         16      16.0   _UISceneTargetOfEventDeferringEnvironmentsDiffAction  ObjC    UIKitCore
+       1         16      16.0   _UISceneUserActivityBSActionsHandler              ObjC    UIKitCore
+       1         16      16.0   _UISceneUserNotificationsBSActionsHandler         ObjC    UIKitCore
+       1         16      16.0   _UIScenefbsSceneBasedMetricsCalculator            ObjC    UIKitCore
+       1         16      16.0   _UIScreenFixedCoordinateSpace                     ObjC    UIKitCore
+       1         16      16.0   _UISheetPresentationMetrics                       ObjC    UIKitCore
+       1         16      16.0   _UISimpleFenceProvider                            ObjC    UIKitCore
+       1         16      16.0   _UITextFieldVisualStyle_iOS                       ObjC    UIKitCore
+       1         16      16.0   _UITextViewVisualStyle_iOS                        ObjC    UIKitCore
+       1         16      16.0   _UIWeakHelper                                     ObjC    UIKitCore
+       1         16      16.0   _UIWindowHostingSceneSafeAreaInsetsSettingsDiffAction  ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneDeviceOrientationSettingsDiffAction  ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneDisplaySettingsDiffAction           ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneFBSSceneTransitionContextDrivenLifecycleSettingsDiffAction  ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneGeometrySettingsDiffAction          ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneLiveResizeDiffAction                ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneOcclusionSettingsDiffAction         ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneStatusBarSettingsDiffAction         ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneUserInterfaceStyleSettingsDiffAction  ObjC    UIKitCore
+       1         16      16.0   _UIWindowSceneWindowingModeDiffAction             ObjC    UIKitCore
+       1         16      16.0   __LSRECORD_NULL_PLACEHOLDER__                     ObjC    CoreServices
+       1         16      16.0   calloc in GetTraitCollectionTSD                   C       UIKitCore
+       1         16      16.0   calloc in _xpc_array_create                       C       libxpc.dylib
+       1         16      16.0   malloc in -[AVAudioSession addObserverForType:name:block:]  C       AudioSession
+       1         16      16.0   malloc in AGX::ProgramVariant<AGX::G10::Encoders, AGX::G10::Classes, AGX::G10::ArgumentTable, true>::ProgramVariant(AGX::G10::Device&, AGCDeserializedReply const&, AGX::ProgramBindingRemap<AGX::G10::Encoders, AGX::G10::Classes> const&, AGX::G10::IndirectArgumentLayout const* const*, bool, bool, bool)  C++     AGXMetalA11
+       1         16      16.0   malloc in AURemoteIO::AURemoteIO(OpaqueAudioComponentInstance*, EIOPersonality)  C++     libEmbeddedSystemAUs.dylib
+       1         16      16.0   malloc in AURemoteIO::DoSpeakerMapping(unsigned int)  C++     libEmbeddedSystemAUs.dylib
+       1         16      16.0   malloc in CA::AttrList::copy_()                   C++     QuartzCore
+       1         16      16.0   malloc in CA::Context::did_connect()              C++     QuartzCore
+       1         16      16.0   malloc in CA::WindowServer::Display::ModeSet::operator=(CA::WindowServer::Display::ModeSet const&)  C++     QuartzCore
+       1         16      16.0   malloc in CADeprecated::XRemoteMachServer::SetServerPort(unsigned int, int)  C++     libAudioToolboxUtility.dylib
+       1         16      16.0   malloc in CAImageQueueSetCollectableCallback      C       QuartzCore
+       1         16      16.0   malloc in CFCharacterSetInvert                    C       CoreFoundation
+       1         16      16.0   malloc in CGColorTransformBaseAcquire             C       CoreGraphics
+       1         16      16.0   malloc in CGFontCacheCreate                       C       CoreGraphics
+       1         16      16.0   malloc in CGGStackCreateWithGState                C       CoreGraphics
+       1         16      16.0   malloc in Init()                                  C       libEmbeddedSystemAUs.dylib
+       1         16      16.0   malloc in InitializeAudioSessionLogging()         C       AudioToolbox
+       1         16      16.0   malloc in TCGFontCache::GetCache()                C++     CoreText
+       1         16      16.0   malloc in TDescriptorSource::GetCache()::'lambda'(void*)::__invoke(void*)  C++     CoreText
+       1         16      16.0   malloc in TFont::GetVariationValues(unsigned long*) const  C++     CoreText
+       1         16      16.0   malloc in UnityDeviceModel                        C       UnityFramework
+       1         16      16.0   malloc in UnitySystemName                         C       UnityFramework
+       1         16      16.0   malloc in UnitySystemVersion                      C       UnityFramework
+       1         16      16.0   malloc in _CFUnsandboxedHomeDirectoryForCurrentUser  C       CoreFoundation
+       1         16      16.0   malloc in __si_module_static_cache_block_invoke   C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_file_block_invoke    C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_mdns_block_invoke    C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_muser_block_invoke   C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_search_block_invoke  C       libsystem_info.dylib
+       1         16      16.0   malloc in _os_workgroup_set_name                  C       libdispatch.dylib
+       1         16      16.0   malloc in acv2::AudioConverterChain::AddStep(std::unique_ptr<acv2::AudioConverterBase>&&)  C++     AudioToolboxCore
+       1         16      16.0   malloc in acv2::ConverterRegistry::AddFactory(acv2::ConverterFactory*)  C++     AudioToolboxCore
+       1         16      16.0   malloc in acv2::PCMConverterFactory::BuildConverterChain(acv2::StreamDescPair const&, acv2::ChainBuildSettings const&, acv2::AudioConverterChain&, acv2::PCMConverterFactory&)  C++     AudioToolboxCore
+       1         16      16.0   malloc in acv2::SampleRateConverter::ReplaceResampler()  C++     AudioToolboxCore
+       1         16      16.0   malloc in addOrRemoveShaderFunctionCache(id<MTLDeviceSPI>, MTLUINT256_t, bool)  C       Metal
+       1         16      16.0   malloc in caulk::synchronized<AudioComponentMgr_NSExtension, std::recursive_mutex, caulk::empty_atomic_interface<AudioComponentMgr_NSExtension>>::synchronized<>()  C++     AudioToolboxCore
+       1         16      16.0   malloc in invocation function for block in AGX::agxaSignpostRegisterForEnablement(void (bool) block_pointer)  C++     AGXMetalA11
+       1         16      16.0   malloc in ripc_Initialize                         C       CoreGraphics
+       1         16      16.0   malloc in std::vector<ATAudioSessionClientImpl* __strong>::__push_back_slow_path<ATAudioSessionClientImpl* const __strong&>(ATAudioSessionClientImpl* const __strong&)  C++     AudioToolbox
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppClass const*> const, char const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass const*> const, char const*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppClass const*> const, char const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass const*> const, char const*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppClass const*> const, char const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppClass const*> const, char const*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppIUnknown*> const, void*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppIUnknown*> const, void*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppIUnknown*> const, void*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppIUnknown*> const, void*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppIUnknown*> const, void*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppIUnknown*> const, void*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<Il2CppObject*> const, il2cpp::gc::CachedCCW>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppObject*> const, il2cpp::gc::CachedCCW>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<Il2CppObject*> const, il2cpp::gc::CachedCCW>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppObject*> const, il2cpp::gc::CachedCCW>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<Il2CppObject*> const, il2cpp::gc::CachedCCW>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<Il2CppObject*> const, il2cpp::gc::CachedCCW>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, Il2CppClass*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, Il2CppClass*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, Il2CppClass*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, MonoGenericParameterInfo const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, MonoGenericParameterInfo const*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, MonoGenericParameterInfo const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, MonoGenericParameterInfo const*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, MonoGenericParameterInfo const*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<___Il2CppMetadataGenericParameterHandle const*> const, MonoGenericParameterInfo const*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<char const*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<char const*> const, Il2CppClass*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<char const*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<char const*> const, Il2CppClass*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<char const*> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<char const*> const, Il2CppClass*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<char*> const, char*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<char*> const, char*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<char*> const, char*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<char*> const, char*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<char*> const, char*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<char*> const, char*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<EventInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<EventInfo const*, Il2CppClass*>> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<EventInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<EventInfo const*, Il2CppClass*>> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<EventInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<EventInfo const*, Il2CppClass*>> const, unsigned long>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppClass*, unsigned int>> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppClass*, unsigned int>> const, Il2CppClass*>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppClass*, unsigned int>> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppClass*, unsigned int>> const, Il2CppClass*>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppClass*, unsigned int>> const, Il2CppClass*>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppClass*, unsigned int>> const, Il2CppClass*>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppImage const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppImage const*, Il2CppClass*>> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppImage const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppImage const*, Il2CppClass*>> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<Il2CppImage const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<Il2CppImage const*, Il2CppClass*>> const, unsigned long>>> const&)  C++     UnityFramework
+       1         16      16.0   malloc in std::vector<google::sparsegroup<std::pair<KeyWrapper<std::pair<PropertyInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<PropertyInfo const*, Il2CppClass*>> const, unsigned long>>>, google::libc_allocator_with_realloc<google::sparsegroup<std::pair<KeyWrapper<std::pair<PropertyInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<PropertyInfo const*, Il2CppClass*>> const, unsigned long>>>>>::__append(unsigned long, google::sparsegroup<std::pair<KeyWrapper<std::pair<PropertyInfo const*, Il2CppClass*>> const, unsigned long>, (unsigned short)48, google::libc_allocator_with_realloc<std::pair<KeyWrapper<std::pair<PropertyInfo const*, Il2CppClass*>> const, unsigned long>>> const&)  C++     UnityFramework
+       1         16      16.0   non-object from libMobileGestalt.dylib            C       libMobileGestalt.dylib
+

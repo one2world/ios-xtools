@@ -1,0 +1,14 @@
+[package]
+name = "xsym"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "ios-xtools: cross-platform pure-Rust symbol store, Mach-O/dSYM/DWARF/Breakpad parser, and HTTP(S) symbol client"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+flate2 = "1"
+plist = "1"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-pki-types = "1"

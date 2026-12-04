@@ -1,0 +1,70 @@
+Hardware Model:  iPhone10,3
+Process:         ChentangGuard [428]
+Path:            /var/containers/Bundle/Application/C1315335-6B5B-4E70-8BA0-482246F83C95/ChentangGuard.app/ChentangGuard
+Load Address:    0x1003c0000
+Identifier:      ChentangGuard
+Version:         ???
+Code Type:       FFFFFFFF
+Platform:        iOS
+Parent Process:  ??? [1]
+
+Date/Time:       2026-10-04 05:37:01.874 +0800
+Launch Time:     2026-10-04 05:36:48.762 +0800
+OS Version:      iPhone OS 16.7.16 (20H392)
+Report Version:  104
+----
+
+leaks Report Version: 3.0
+Process 428: 117795 nodes malloced for 391001 KB
+Process 428: 50 leaks for 5410144 total leaked bytes.
+
+Leak: 0x10c114000  size=294912  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x119dc0000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x119e00000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x119e28000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a0f8000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a120000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a3f0000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a418000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a6e8000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a710000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11a9e0000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11aa08000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11acc0000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11ad10000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11ad48000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x11ad70000  size=294912  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x121d6f5a0  size=384  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x121d6f720  size=384  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x121d6f8a0  size=384  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x121d6fa20  size=384  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12359c000  size=294912  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x123620000  size=294912  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x123690000  size=294912  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12ce80000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12cea8000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e300000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e328000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e350000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e378000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e3b0000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e3d8000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e400000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x12e428000  size=163840  zone: MallocHelperZone_0x10042c000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x280f329c0  size=64  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x280f359c0  size=64  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x280f35ac0  size=64  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x2817412e0  size=16  zone: DefaultMallocZone_0x100458000   malloc in CGGStackCreateWithGState  C  CoreGraphics
+Leak: 0x281a20750  size=48  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x281a208a0  size=48  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x281a3dec0  size=48  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x282045440  size=192  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x28205d5c0  size=192  zone: DefaultMallocZone_0x100458000   CGContext  CFType  CoreGraphics
+Leak: 0x28205eb80  size=192  zone: DefaultMallocZone_0x100458000   calloc in CGGStateCreate  C  CoreGraphics
+Leak: 0x282248e70  size=176  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x2822593f0  size=176  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x28225b2e0  size=176  zone: DefaultMallocZone_0x100458000   memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long)  C++  UnityFramework
+Leak: 0x282749cb0  size=144  zone: DefaultMallocZone_0x100458000   malloc in CGGStateClipReset  C  CoreGraphics
+Leak: 0x2831105a0  size=96  zone: DefaultMallocZone_0x100458000   malloc in CGRenderingStateCreate  C  CoreGraphics
+Leak: 0x2836857c0  size=80  zone: DefaultMallocZone_0x100458000   calloc in CGGStateReset  C  CoreGraphics
+Leak: 0x283e69490  size=112  zone: DefaultMallocZone_0x100458000   malloc in maybe_copy_text_state  C  CoreGraphics

@@ -1,0 +1,75 @@
+Process 56896: 3 zones
+
+All zones: 40868 nodes malloced - Sizes: 256KB[1] 8KB[1] 5KB[2] 1.5KB[1] 1.25KB[20002] 1KB[1] 896[2] 640[5] 512[1] 448[1] 384[3] 320[5] 224[3] 192[13] 160[61] 128[124] 112[51] 96[7] 80[34] 64[20056] 48[236] 32[253] 16[5] 
+
+Found:  164 ObjC classes  45 Swift classes  67 CFTypes
+Derived 22 type names for non-objects from allocation backtraces
+
+-----------------------------------------------------------------------
+All zones: 40868 nodes (27235392 bytes)
+
+   COUNT      BYTES       AVG   CLASS_NAME                                        TYPE    BINARY
+   =====      =====       ===   ==========                                        ====    ======
+   20000   25600000    1280.0   NSConcreteMutableData (Bytes Storage)             C       Foundation
+   20000    1280000      64.0   NSConcreteMutableData                             ObjC    Foundation
+     410      15904      38.8   Class.data (class_rw_t)                           C       libobjc.A.dylib
+     190      25776     135.7   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+      36       4608     128.0   memalign in id2data(objc_object*, SyncKind, usage)  C       libobjc.A.dylib
+      26       1984      76.3   CFData                                            ObjC    CoreFoundation
+      23       4080     177.4   non-object in zone DefaultMallocZone_0x100fc4000          <unknown>
+      23       1472      64.0   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+      23       1296      56.3   Class.data.extended (class_rw_ext_t)              C       libobjc.A.dylib
+      21       1680      80.0   Class.data.readonly (class_ro_t)                  C       libobjc.A.dylib
+      17       1776     104.5   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       6       1072     178.7   xpc_string_t (Storage)                            C       libxpc.dylib
+       6        288      48.0   xpc_string_t                                      ObjC    libxpc.dylib
+       5        416      83.2   malloc_with_options_outlined in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+       4        576     144.0   calloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       4        480     120.0   CGColor                                           CFType  CoreGraphics
+       4        448     112.0   CGColorSpace                                      CFType  CoreGraphics
+       4        192      48.0   NSMutableDictionary                               ObjC    CoreFoundation
+       3       1280     426.7   ColorSyncProfile                                  CFType  ColorSync
+       3        672     224.0   malloc in cacheCanonicalSpecializedMetadata(swift::TargetTypeContextDescriptor<swift::InProcess> const*, long*)::$_0::__invoke(void*)  C++     libswiftCore.dylib
+       3        640     213.3   NSMutableDictionary (Storage)                     C       CoreFoundation
+       3        192      64.0   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+       3        176      58.7   calloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::resize(swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::IndexStorage, unsigned char, swift::HashMapElementWrapper<swift::GenericCacheEntry>*)  C++     libswiftCore.dylib
+       2       5136    2568.0   calloc in nw::object::class_def::register_method_def(nw::object::class_def::method_def const&, void (nw::object::*)())  C++     Network
+       2       5136    2568.0   calloc in nw::object::class_def::setup(std::deque<void (nw::object::*)(), nw::c_allocator<void (nw::object::*)()>>&)  C++     Network
+       2       1024     512.0   CFDictionary (Key Storage)                        C       CoreFoundation
+       2       1024     512.0   CFDictionary (Value Storage)                      C       CoreFoundation
+       2        224     112.0   NSURL                                             ObjC    CoreFoundation
+       2        224     112.0   malloc in __CGTypeRegisterInternal                C       CoreGraphics
+       2        208     104.0   CFString                                          ObjC    CoreFoundation
+       2        192      96.0   xpc_dictionary_t                                  ObjC    libxpc.dylib
+       2        160      80.0   CFDictionary                                      ObjC    CoreFoundation
+       2        128      64.0   Swift._ContiguousArrayStorage<Swift.String>       Swift   libswiftCore.dylib
+       2         96      48.0   malloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       2         96      48.0   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsertExternallyLocked<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+       1     262144  262144.0   NSMutableArray (Storage)                          C       CoreFoundation
+       1       8192    8192.0   @autoreleasepool content                          C       libobjc.A.dylib
+       1       1280    1280.0   calloc in __CFTSDGetTable                         C       CoreFoundation
+       1       1280    1280.0   malloc in cache_t::collect_free(bucket_t*, unsigned int)  C++     libobjc.A.dylib
+       1        896     896.0   malloc in __CGColorSpaceCreateWithName_block_invoke  C       CoreGraphics
+       1        640     640.0   CFMachPort                                        CFType  CoreFoundation
+       1        512     512.0   malloc in __ColorSyncProfileCreateWithName_block_invoke  C       ColorSync
+       1        320     320.0   malloc in __CFBasicHashGetPtrIndex_block_invoke   C       CoreFoundation
+       1        192     192.0   _NSThreadData                                     ObjC    Foundation
+       1        128     128.0   calloc in color_space_state_create_device_gray    C       CoreGraphics
+       1        128     128.0   calloc in color_space_state_create_device_rgb     C       CoreGraphics
+       1        128     128.0   dispatch_queue_t (serial)                         ObjC    libdispatch.dylib
+       1         96      96.0   Foundation.LockedState<Foundation._NSSwiftProcessInfo.State>.(_Buffer in $18f211314)<>  Swift   Foundation
+       1         80      80.0   _NSMainThread                                     ObjC    Foundation
+       1         80      80.0   _NSSwiftProcessInfo                               Swift   Foundation
+       1         80      80.0   calloc in fetch_cache(bool)                       C       libobjc.A.dylib
+       1         64      64.0   Foundation.LockedState<Foundation._ProcessInfo.State>.(_Buffer in $18f211314)<>  Swift   Foundation
+       1         64      64.0   NSMutableArray                                    ObjC    CoreFoundation
+       1         64      64.0   Swift._ContiguousArrayStorage<Swift.Array<Swift.UInt8>>  Swift   libswiftCore.dylib
+       1         64      64.0   xpc_array_t (Storage)                             C       libxpc.dylib
+       1         64      64.0   xpc_pipe_t                                        ObjC    libxpc.dylib
+       1         48      48.0   Foundation.LockedState<Swift.Optional<Swift.String>>.(_Buffer in $18f211314)<>  Swift   Foundation
+       1         48      48.0   _ProcessInfo                                      Swift   Foundation
+       1         48      48.0   xpc_array_t                                       ObjC    libxpc.dylib
+       1         32      32.0   malloc in CGPropertiesCreate                      C       CoreGraphics
+       1         32      32.0   malloc in _CFProcessPath                          C       CoreFoundation
+       1         32      32.0   malloc in swift_getForeignTypeMetadata            C       libswiftCore.dylib
+

@@ -1,0 +1,25 @@
+Process:         hog [56896]
+Path:            /private/tmp/hog
+Load Address:    0x100bcc000
+Identifier:      hog
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  launchd [1]
+Target Type:     live task
+
+Date/Time:       2026-10-25 22:53:51.030 +0800
+Launch Time:     2026-10-25 22:53:47.998 +0800
+OS Version:      macOS 26.6 (25G72)
+Report Version:  7
+Analysis Tool:   /usr/bin/leaks
+
+Physical footprint:         31.7M
+Physical footprint (peak):  31.7M
+Idle exit:                  untracked
+----
+
+leaks Report Version: 4.0, multi-line stacks
+Process 56896: 40868 nodes malloced for 26598 KB
+Process 56896: 0 leaks for 0 total leaked bytes.
+

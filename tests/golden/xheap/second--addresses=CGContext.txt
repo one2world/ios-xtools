@@ -1,0 +1,30 @@
+Process:         hog [54819]
+Path:            /private/tmp/hog
+Load Address:    0x1046d0000
+Identifier:      hog
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  launchd [1]
+Target Type:     live task
+
+Date/Time:       2026-10-25 22:52:55.146 +0800
+Launch Time:     2026-10-25 22:52:52.130 +0800
+OS Version:      macOS 26.6 (25G72)
+Report Version:  7
+Analysis Tool:   /usr/bin/leaks
+
+Physical footprint:         30.3M
+Physical footprint (peak):  30.3M
+Idle exit:                  untracked
+----
+
+Process 54819: 1 zone
+
+All zones: 40868 nodes malloced - Sizes: 240KB[1] 4KB[3] 1.5KB[1] 1.25KB[20001] 1KB[2] 896[2] 640[3] 512[2] 448[2] 384[3] 320[2] 256[3] 192[16] 160[58] 128[86] 112[45] 96[15] 80[29] 64[57] 48[20074] 32[454] 16[9] 
+
+Found:  164 ObjC classes  45 Swift classes  67 CFTypes
+Derived 22 type names for non-objects from allocation backtraces
+
+Active blocks in all zones that match pattern 'CGContext':
+

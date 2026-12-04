@@ -1,0 +1,74 @@
+Hardware Model:  iPhone10,3
+Process:         ChentangGuard [428]
+Path:            /var/containers/Bundle/Application/C1315335-6B5B-4E70-8BA0-482246F83C95/ChentangGuard.app/ChentangGuard
+Load Address:    0x1003c0000
+Identifier:      ChentangGuard
+Version:         ???
+Code Type:       FFFFFFFF
+Platform:        iOS
+Parent Process:  ??? [1]
+
+Date/Time:       2026-10-04 05:37:01.874 +0800
+Launch Time:     2026-10-04 05:36:48.762 +0800
+OS Version:      iPhone OS 16.7.16 (20H392)
+Report Version:  104
+----
+
+leaks Report Version: 4.0
+Process 428: 117795 nodes malloced for 391001 KB
+Process 428: 50 leaks for 5410144 total leaked bytes.
+
+    50 (5.16M) << TOTAL >>
+      1 (288K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x10c114000> [294912]
+      1 (288K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11ad70000> [294912]
+      1 (288K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12359c000> [294912]
+      1 (288K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x123620000> [294912]
+      1 (288K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x123690000> [294912]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x119dc0000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x119e00000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x119e28000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a0f8000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a120000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a3f0000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a418000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a6e8000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a710000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11a9e0000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11aa08000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11acc0000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11ad10000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x11ad48000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12ce80000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12cea8000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e300000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e328000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e350000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e378000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e3b0000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e3d8000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e400000> [163840]
+      1 (160K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x12e428000> [163840]
+
+      14 (2.53K) ROOT LEAK: <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x121d6fa20> [384]
+         12 (1.97K) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x121d6f8a0> [384]
+            8 (1.31K) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x121d6f720> [384]
+               4 (672 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x121d6f5a0> [384]
+                  1 (176 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x28225b2e0> [176]
+                  1 (64 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x280f35ac0> [64]
+                  1 (48 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x281a208a0> [48]
+               1 (176 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x2822593f0> [176]
+               1 (64 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x280f359c0> [64]
+               1 (48 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x281a20750> [48]
+            1 (176 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x282248e70> [176]
+            1 (64 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x280f329c0> [64]
+            1 (48 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x281a3dec0> [48]
+         1 (192 bytes) <memalign in MemoryManager::LowLevelAllocate(unsigned long, unsigned long) 0x282045440> [192]
+
+      7 (832 bytes) ROOT LEAK: <CGContext 0x28205d5c0> [192]
+         4 (528 bytes) <calloc in CGGStateCreate 0x28205eb80> [192]
+            1 (144 bytes) <malloc in CGGStateClipReset 0x282749cb0> [144]
+            1 (112 bytes) <malloc in maybe_copy_text_state 0x283e69490> [112]
+            1 (80 bytes) <calloc in CGGStateReset 0x2836857c0> [80]
+         1 (96 bytes) <malloc in CGRenderingStateCreate 0x2831105a0> [96]
+         1 (16 bytes) <malloc in CGGStackCreateWithGState 0x2817412e0> [16]
+

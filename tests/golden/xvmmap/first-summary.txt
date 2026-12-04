@@ -1,0 +1,73 @@
+Hardware Model:  iPhone10,3
+Process:         ChentangGuard [428]
+Path:            /var/containers/Bundle/Application/C1315335-6B5B-4E70-8BA0-482246F83C95/ChentangGuard.app/ChentangGuard
+Load Address:    0x1003c0000
+Identifier:      ChentangGuard
+Version:         ???
+Code Type:       FFFFFFFF
+Platform:        iOS
+Parent Process:  ??? [1]
+
+Date/Time:       2026-10-04 05:37:01.874 +0800
+Launch Time:     2026-10-04 05:36:48.762 +0800
+OS Version:      iPhone OS 16.7.16 (20H392)
+Report Version:  104
+----
+
+ReadOnly portion of Libraries: Total=1.0G resident=207.9M(20%) swapped_out_or_unallocated=831.7M(80%)
+Writable regions: Total=1.3G written=384.6M(29%) resident=483.5M(37%) swapped_out=121.9M(9%) unallocated=700.2M(54%)
+
+                                VIRTUAL RESIDENT    DIRTY  SWAPPED VOLATILE   NONVOL    EMPTY   REGION 
+REGION TYPE                        SIZE     SIZE     SIZE     SIZE     SIZE     SIZE     SIZE    COUNT (non-coalesced) 
+===========                     ======= ========    =====  ======= ========   ======    =====  ======= 
+Activity Tracing                   256K      32K      32K       0K       0K      32K       0K        1 
+ColorSync                           64K       0K       0K      64K       0K       0K       0K        4 
+CoreAnimation                       48K      48K      48K       0K       0K      48K       0K        3 
+Foundation                          16K      16K      16K       0K       0K       0K       0K        1 
+IOAccelerator                    183.2M   160.6M   160.6M    20.6M       0K   160.5M    1952K      263 
+IOKit                              112K     112K     112K       0K       0K       0K       0K        7 
+IOSurface                         32.2M    32.2M    32.2M       0K       0K    32.2M       0K        3 
+Kernel Alloc Once                   32K      16K      16K       0K       0K       0K       0K        1 
+MALLOC                            10.0M      80K      80K     112K       0K       0K       0K        2 
+MALLOC guard page                  128K       0K       0K       0K       0K       0K       0K        8 
+MALLOC metadata                    240K     208K     208K      32K       0K       0K       0K       11 
+MALLOC_LARGE                     356.8M   188.8M   188.8M    69.9M       0K       0K       0K      867         see MALLOC ZONE table below
+MALLOC_LARGE metadata              256K     256K     256K       0K       0K       0K       0K        1         see MALLOC ZONE table below
+MALLOC_NANO                      512.0M    5504K    5488K    1936K       0K       0K       0K        1         see MALLOC ZONE table below
+MALLOC_SMALL                      56.0M    10.0M     9.8M    1840K       0K       0K       0K        7         see MALLOC ZONE table below
+MALLOC_TINY                       16.0M    10.1M     9.9M     112K       0K       0K       0K       16         see MALLOC ZONE table below
+MALLOC_TINY (empty)               3072K      96K      96K       0K       0K       0K       0K        3         see MALLOC ZONE table below
+Performance tool data             64.7M    51.8M    51.8M    12.9M       0K       0K       0K       49         not counted in TOTAL below
+STACK GUARD                        672K       0K       0K       0K       0K       0K       0K       42 
+Stack                             23.5M     768K     768K     256K       0K       0K       0K       42 
+VM_ALLOCATE                       67.4M    21.7M    21.7M    13.9M       0K       0K       0K       78 
+VM_ALLOCATE (reserved)            1184K       0K       0K       0K       0K       0K       0K       22         reserved VM address space (unallocated)
+__CTF                               824      824       0K       0K       0K       0K       0K        1 
+__DATA                            14.1M    9450K    4207K     681K       0K       0K       0K      568 
+__DATA_CONST                      57.4M    40.0M    3125K    1200K       0K       0K       0K      582 
+__DATA_DIRTY                      5750K    3841K     530K     307K       0K       0K       0K      538 
+__FONT_DATA                          4K       0K       0K       0K       0K       0K       0K        1 
+__INFO_FILTER                         8        8       0K       0K       0K       0K       0K        1 
+__LINKEDIT                       397.5M    18.5M       0K       0K       0K       0K       0K        4 
+__OBJC_RO                         79.8M    43.0M       0K       0K       0K       0K       0K        1 
+__OBJC_RW                         2464K    2160K      48K       0K       0K       0K       0K        1 
+__TEXT                           642.1M   189.4M       0K       0K       0K       0K       0K      587 
+dyld private memory                272K      64K      64K       0K       0K       0K       0K        2 
+mapped file                      127.0M    18.9M       0K       0K       0K       0K       0K       17 
+shared memory                      416K     160K     160K      32K       0K      80K       0K        7 
+unused but dirty shlib __DATA      237K     186K     186K      51K       0K       0K       0K      173 
+===========                     ======= ========    =====  ======= ========   ======    =====  ======= 
+TOTAL                              2.5G   755.7M   438.1M   110.8M       0K   192.8M    1952K     3866 
+TOTAL, minus reserved VM space     2.5G   755.7M   438.1M   110.8M       0K   192.8M    1952K     3866 
+
+                                            VIRTUAL   RESIDENT      DIRTY    SWAPPED ALLOCATION      BYTES DIRTY+SWAP          REGION
+MALLOC ZONE                                    SIZE       SIZE       SIZE       SIZE      COUNT  ALLOCATED  FRAG SIZE  % FRAG   COUNT
+===========                                 =======  =========  =========  =========  =========  =========  =========  ======  ======
+DefaultMallocZone_0x100458000                512.0M      5504K      5488K      1936K      95973      6255K      1169K     16%       1
+MallocHelperZone_0x10042c000                 418.1M     209.2M     208.7M      71.8M      21542     375.5M         0K      0%     887
+QuartzCore_0x1004d4000                        14.0M       192K       192K        32K        268        29K       195K     88%       7
+caulk::audio_buffer_resource_0x28244a088      10.0M        80K        80K       112K         12       161K        31K     17%       2
+caulk::global_page_cache_0x28244a128             0K         0K         0K         0K          0         0K         0K      0%       0
+===========                                 =======  =========  =========  =========  =========  =========  =========  ======  ======
+TOTAL                                        954.1M     214.8M     214.3M      73.8M     117795     381.8M         0K      0%     897
+

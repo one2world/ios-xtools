@@ -1,0 +1,14 @@
+[package]
+name = "xmsl-collector"
+version = "0.1.0"
+edition = "2021"
+description = "Offline macOS memory tool: xmsl-collector"
+license = "Apache-2.0"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+idevice = { version = "0.1.68", default-features = false, features = ["usbmuxd", "dvt", "ring"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+plist = "1"

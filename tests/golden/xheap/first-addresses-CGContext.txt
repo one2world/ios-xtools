@@ -1,0 +1,26 @@
+Hardware Model:  iPhone10,3
+Process:         ChentangGuard [428]
+Path:            /var/containers/Bundle/Application/C1315335-6B5B-4E70-8BA0-482246F83C95/ChentangGuard.app/ChentangGuard
+Load Address:    0x1003c0000
+Identifier:      ChentangGuard
+Version:         ???
+Code Type:       FFFFFFFF
+Platform:        iOS
+Parent Process:  ??? [1]
+
+Date/Time:       2026-10-04 05:37:01.874 +0800
+Launch Time:     2026-10-04 05:36:48.762 +0800
+OS Version:      iPhone OS 16.7.16 (20H392)
+Report Version:  104
+----
+
+Process 428: 5 zones
+
+All zones: 117795 nodes malloced - Sizes: 61456KB[1] 32784KB[1] 16400KB[2] 9520KB[2] 4352KB[1] 4112KB[1] 2464KB[2] 2320KB[2] 2192KB[6] 1040KB[124] 1024KB[1] 848KB[1] 688KB[1] 640KB[1] 528KB[5] 400KB[1] 352KB[3] 336KB[4] 320KB[1] 288KB[7] 272KB[4] 240KB[1] 208KB[12] 192KB[1] 176KB[1] 160KB[28] 144KB[44] 128KB[2] 112KB[6] 96KB[4] 80KB[15] 64KB[351] 48KB[63] 32KB[160] 16KB[14] 15KB[2] 14.5KB[7] 14KB[2] 13.5KB[7] 13KB[20] 12.5KB[3] 11.5KB[5] 11KB[5] 10.5KB[7] 10KB[8] 9.5KB[13] 9KB[16] 8.5KB[33] 8KB[19] 7.5KB[29] 7KB[10] 6.5KB[49] 6KB[37] 5.5KB[39] 5KB[51] 4.5KB[59] 4KB[110] 3.5KB[99] 3KB[107] 2.5KB[361] 2KB[759] 1.5KB[2860] 1KB[81] 1008[186] 992[249] 976[48] 960[249] 944[276] 928[43] 912[300] 896[401] 880[7] 864[408] 848[344] 832[61] 816[294] 800[371] 784[58] 768[367] 752[340] 736[69] 720[239] 704[251] 688[12] 672[251] 656[194] 640[106] 624[186] 608[261] 592[90] 576[228] 560[170] 544[274] 528[437] 512[265] 496[441] 480[138] 464[218] 448[205] 432[651] 416[320] 400[122] 384[516] 368[766] 352[271] 336[314] 320[254] 304[3396] 288[500] 272[753] 256[263] 240[160] 224[178] 208[506] 192[302] 176[178] 160[1025] 144[1555] 128[2538] 112[4383] 96[3718] 80[13457] 64[24092] 48[32239] 32[10180] 16[1450] 
+
+Found:  1225 ObjC classes  10 Swift classes  123 CFTypes
+Derived 445 type names for non-objects from allocation backtraces
+
+Active blocks in all zones that match pattern 'CGContext':
+0x28205d5c0: CGContext (192 bytes)
+

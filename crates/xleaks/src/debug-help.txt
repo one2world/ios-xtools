@@ -1,0 +1,11 @@
+Modes of 'leaks <process> --debug'.  More than one different mode flag can be passed,
+such as '--debug='.*Storage.*' --debug=references'.
+    --debug            -- full output
+    --debug=layout     -- full output, including object layout and values of ivars
+    --debug=histogram  -- only show histogram of number of allocations having each reference count
+    --debug=references -- only show references to the allocation (not content or layout), and only if reference count > 1
+    --debug=contents   -- only show contents (reference from the allocation)
+    --debug=<address>  -- only show the allocation at or containing <address>
+    --debug=<classes-pattern>  -- show allocations whose class name matches pattern
+    --debug=<region-description-pattern>  -- show non-malloc nodes (e.g. VM regions, threads) whose description matches pattern
+    --debug=stacks     -- show stack backtraces for nodes
