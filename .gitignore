@@ -1,0 +1,21 @@
+# Rust & build outputs
+/target/
+/build/
+/dist/
+*.o
+*.dSYM/
+
+# macOS / Windows / Linux OS files
+.DS_Store
+Thumbs.db
+
+# Editor & IDE
+*.swp
+.idea/
+.vscode/
+
+# User-supplied memgraph / stack-log fixtures & symbol stores (never commit private captures)
+/work/
+*.memgraph
+*.msl
+/symbol-store/

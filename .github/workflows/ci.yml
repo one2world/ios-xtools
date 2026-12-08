@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Run workspace unit tests
+        run: cargo test --workspace
+
+      - name: Build release binaries
+        run: cargo build --release --workspace
+
+      - name: Run cross-platform portable acceptance
+        shell: bash
+        run: bash scripts/verify-portable.sh
+
+      - name: Audit zero Apple private-framework dependencies (macOS)
+        if: matrix.os == 'macos-latest'
+        shell: bash
+        run: bash scripts/verify-no-macos.sh
+
+      - name: Run macOS differential acceptance against /usr/bin tools
+        if: matrix.os == 'macos-latest'
+        shell: bash
+        run: bash scripts/verify-fast.sh

@@ -1,0 +1,20 @@
+[package]
+name = "xfootprint"
+version = "0.1.0"
+edition = "2021"
+description = "Offline macOS footprint analysis"
+license = "Apache-2.0"
+
+[[bin]]
+name = "xfootprint"
+path = "src/main.rs"
+
+[dependencies]
+plist = "1"
+flate2 = "1"
+anyhow = "1"
+cpp_demangle = "0.5.1"
+regex = "1.13.1"
+swift-demangler = "0.2.0"
+libc = "0.2"
+xsym = { path = "../xsym" }

@@ -1,0 +1,15 @@
+[package]
+name = "xsymbols"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+readme = "README.md"
+description = "ios-xtools: cross-platform symbol store indexer, inspector, and memgraph symbol coverage checker"
+
+[[bin]]
+name = "xsymbols"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+xsym = { path = "../xsym" }

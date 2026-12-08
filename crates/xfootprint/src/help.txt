@@ -1,0 +1,25 @@
+Gather memory information about a process or set of processes
+Usage: footprint [args] [proc/pid/memgraph [proc/pid/memgraph [...]]]
+    -a, --all                 target all processes
+    -j, --json <file>         print json output to a file
+    -h, --help                print this output
+    -p, --proc <name>         target a process by name
+    -p, --pid <pid>           target a process by process ID
+    -x, --exclude <name/pid>  exclude a process
+    -s, --skip                skip processes that are idle-exit clean
+    --minFootprint <MiB>      skip processes with footprint less than the provided minimum
+    --forkCorpse              analyze a forked corpse of the target process (not compatible with --all)
+    -v                        print all regions and vmmap-like output of address space layout
+                              (default output is a summary)
+    -f, --format <fmt>        <fmt> is one of 'bytes', 'formatted', or 'pages' (default: formatted)
+    --sort <column>           change the column used for sorting (default: dirty)
+    -w, --wide                show wide output with all columns and full paths (implies --swapped --wired)
+    --swapped                 show swapped/compressed column
+    --wired                   show wired column
+    --vmObjectDirty           interpret dirty memory as viewed by VM objects in the kernel
+    --unmapped                search all processes for unmapped memory owned by the target processes
+    --sample <interval>       repeatedly gather footprint at the given sampling interval in seconds
+                              (can be fractional — e.g. 0.5)
+    --sample-duration <secs>  how long to sample in seconds (default: 0 / unlimited)
+    --noCategories            print only total footprint and auxiliary data
+    --sysFootprint            print system memory footprint data (boot_carveout, sys_wired, sys_unwired, sys_footprint)
